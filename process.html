@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0A0A0A">
+<title>Процесс работы и бриф | Andy.craft</title>
+<meta name="description" content="Как я работаю: 7 этапов от брифа до запуска. Заполните бриф онлайн — информация отправится мне в MAX. Отвечу в течение 2 часов.">
+<meta name="author" content="Andy.craft · Андрей">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://gositepro.ru/process">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Andy.craft">
+<meta property="og:title" content="Процесс работы и бриф">
+<meta property="og:description" content="7 этапов работы + онлайн-бриф с отправкой в MAX.">
+<meta property="og:url" content="https://gositepro.ru/process">
+<link rel="icon" type="image/svg+xml" href='data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><circle cx="16" cy="16" r="15" fill="none" stroke="%23D4FF47" stroke-width="1.5"/><text x="16" y="21" font-family="Arial" font-size="18" font-weight="900" fill="%23D4FF47" text-anchor="middle">A</text></svg>'>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=JetBrains+Mono:wght@300;400;500&family=Archivo+Black&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0A0A0A;--bg-2:#111;--bg-3:#181818;--line:#222;--line-2:#2F2F2F;--text:#F5F1E8;--text-2:#B5AFA3;--muted:#6B6660;--accent:#D4FF47;--hot:#FF4F9A;--serif:'Fraunces',Georgia,serif;--sans:'Space Grotesk',system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace;--display:'Archivo Black',sans-serif;}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:var(--sans);color:var(--text);background:var(--bg);line-height:1.5;font-weight:400;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+img,svg{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit;}
+input,textarea{font-family:inherit;}
+h1,h2,h3{font-family:var(--sans);font-weight:700;letter-spacing:-0.02em;line-height:1.05;}
+em{font-family:var(--serif);font-style:italic;font-weight:300;text-transform:none;letter-spacing:-0.01em;color:var(--accent);}
+p{margin:0 0 1rem;}
+.container{max-width:1320px;margin:0 auto;padding:0 40px;}
+@media(max-width:760px){.container{padding:0 20px;}}
+.noise{position:fixed;inset:0;pointer-events:none;z-index:100;opacity:0.035;mix-blend-mode:overlay;}
+.site-header{position:fixed;inset:0 0 auto 0;z-index:50;padding:20px 40px;display:flex;align-items:center;justify-content:space-between;backdrop-filter:blur(14px);background:rgba(10,10,10,0.6);border-bottom:1px solid var(--line);}
+@media(max-width:760px){.site-header{padding:14px 20px;}}
+.logo{display:flex;align-items:center;gap:12px;}
+.logo-mark{width:36px;height:36px;position:relative;}
+.logo-mark::before{content:'';position:absolute;inset:0;border:1.5px solid var(--accent);border-radius:50%;animation:spin 20s linear infinite;}
+@keyframes spin{to{transform:rotate(360deg);}}
+.logo-mark::after{content:'A';position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:1rem;color:var(--accent);}
+.logo-text{display:flex;flex-direction:column;line-height:1;}
+.logo-name{font-family:var(--display);font-size:0.9375rem;letter-spacing:-0.01em;}
+.logo-sub{font-family:var(--mono);font-size:0.5625rem;color:var(--muted);margin-top:3px;letter-spacing:0.2em;text-transform:uppercase;}
+.nav{display:flex;align-items:center;gap:28px;}
+.nav-list{display:flex;gap:28px;list-style:none;}
+.nav-list a{font-size:0.875rem;font-weight:500;color:var(--text-2);transition:color .2s;}
+.nav-list a:hover{color:var(--text);}
+.nav-cta{padding:11px 20px;background:var(--accent);color:var(--bg);font-family:var(--mono);font-size:0.6875rem;font-weight:500;letter-spacing:0.15em;text-transform:uppercase;border-radius:100px;transition:transform .2s,background .2s;}
+.nav-cta:hover{background:var(--text);transform:scale(1.05);}
+@media(max-width:920px){.nav-list{display:none;}}
+.breadcrumbs{padding:110px 0 0;font-family:var(--mono);font-size:0.6875rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);}
+.breadcrumbs ol{list-style:none;display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+.breadcrumbs a{color:var(--text-2);transition:color .2s;}
+.breadcrumbs a:hover{color:var(--accent);}
+.breadcrumbs li{display:flex;align-items:center;gap:10px;}
+.breadcrumbs li:not(:last-child)::after{content:'→';color:var(--line-2);}
+.breadcrumbs li[aria-current]{color:var(--accent);}
+.process-hero{padding:60px 0 80px;}
+.process-hero h1{font-family:var(--display);font-size:clamp(2rem,5vw,3.5rem);line-height:0.95;letter-spacing:-0.03em;text-transform:uppercase;margin-bottom:24px;}
+.process-hero h1 em{font-family:var(--serif);font-style:italic;font-weight:300;text-transform:none;color:var(--accent);font-size:0.9em;}
+.process-hero-desc{font-family:var(--serif);font-weight:300;font-size:1.125rem;line-height:1.55;color:var(--text-2);max-width:640px;}
+section{padding:100px 0;position:relative;}
+@media(max-width:760px){section{padding:70px 0;}}
+.section-label{display:inline-flex;align-items:center;gap:12px;font-family:var(--mono);font-size:0.6875rem;color:var(--accent);text-transform:uppercase;letter-spacing:0.2em;margin-bottom:20px;}
+.section-label::before{content:'';width:28px;height:1px;background:var(--accent);}
+.section-head{margin-bottom:56px;}
+.section-title{margin-bottom:16px;}
+.section-subtitle{font-family:var(--serif);font-style:italic;font-weight:300;font-size:1.125rem;color:var(--text-2);line-height:1.55;max-width:640px;}
+.process-timeline{display:flex;flex-direction:column;border-top:1px solid var(--line);}
+.process-step{display:grid;grid-template-columns:120px 1fr 200px;gap:32px;padding:32px 24px;border-bottom:1px solid var(--line);align-items:start;transition:background .3s,padding .3s;position:relative;}
+.process-step:hover{background:var(--bg-3);padding-left:32px;}
+.process-step::before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--accent);transform:scaleY(0);transform-origin:top;transition:transform .4s cubic-bezier(0.19,1,0.22,1);}
+.process-step:hover::before{transform:scaleY(1);}
+.process-step-num{font-family:var(--display);font-size:2.5rem;line-height:1;color:var(--accent);letter-spacing:-0.03em;}
+.process-step-body{display:flex;flex-direction:column;gap:10px;}
+.process-step-title{font-family:var(--serif);font-weight:400;font-size:1.375rem;line-height:1.2;letter-spacing:-0.01em;text-transform:none;}
+.process-step-desc{font-size:0.875rem;color:var(--text-2);line-height:1.6;max-width:640px;}
+.process-step-need{font-size:0.8125rem;color:var(--muted);line-height:1.5;padding:12px 16px;background:var(--bg-2);border:1px solid var(--line);border-radius:10px;}
+.process-step-need strong{color:var(--text);font-weight:500;display:block;margin-bottom:4px;font-family:var(--mono);font-size:0.6875rem;text-transform:uppercase;letter-spacing:0.1em;}
+.process-step-time{display:flex;flex-direction:column;gap:4px;align-self:flex-start;}
+.process-step-time-label{font-family:var(--mono);font-size:0.5625rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.12em;}
+.process-step-time-value{font-family:var(--display);font-size:1.125rem;color:var(--accent);letter-spacing:-0.02em;}
+@media(max-width:860px){.process-step{grid-template-columns:60px 1fr;gap:16px;padding:24px 16px;}.process-step:hover{padding-left:20px;}.process-step-num{font-size:2rem;}.process-step-time{grid-column:2;justify-self:start;}}
+@media(max-width:560px){.process-step{grid-template-columns:1fr;gap:10px;}.process-step-num{font-size:1.5rem;}.process-step-time{grid-column:1;}}
+.brief{background:var(--bg-2);border-top:1px solid var(--line);}
+.brief-wrap{max-width:860px;margin:0 auto;}
+.brief-form{background:var(--bg-3);border:1px solid var(--accent);border-radius:20px;padding:40px 36px;position:relative;overflow:hidden;}
+.brief-form::before{content:'';position:absolute;top:-30%;right:-10%;width:340px;height:340px;background:radial-gradient(circle,var(--hot) 0%,transparent 60%);opacity:0.06;filter:blur(60px);pointer-events:none;}
+.brief-title{font-family:var(--serif);font-weight:400;font-size:clamp(1.375rem,2.5vw,2rem);margin-bottom:6px;text-transform:none;letter-spacing:-0.01em;line-height:1.1;position:relative;z-index:1;}
+.brief-title em{color:var(--accent);}
+.brief-subtitle{font-size:0.875rem;color:var(--muted);margin-bottom:32px;font-family:var(--serif);font-style:italic;font-weight:300;position:relative;z-index:1;}
+.brief-grid{display:grid;gap:24px;position:relative;z-index:1;}
+.brief-field{display:flex;flex-direction:column;gap:10px;}
+.brief-field label{font-family:var(--mono);font-size:0.6875rem;color:var(--accent);text-transform:uppercase;letter-spacing:0.15em;}
+.brief-options{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;}
+.brief-option{padding:14px 16px;border:1px solid var(--line-2);background:transparent;font-size:0.875rem;text-align:left;transition:all .25s;color:var(--text);border-radius:10px;cursor:pointer;}
+.brief-option:hover{border-color:var(--text-2);}
+.brief-option.active{border-color:var(--accent);background:var(--accent);color:var(--bg);font-weight:500;}
+.brief-option small{display:block;font-family:var(--mono);font-size:0.625rem;margin-top:4px;opacity:0.7;}
+.brief-checkboxes{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:8px;}
+.brief-checkbox{display:flex;align-items:center;gap:10px;padding:12px 14px;border:1px solid var(--line-2);cursor:pointer;font-size:0.8125rem;color:var(--text-2);transition:all .25s;border-radius:10px;}
+.brief-checkbox:hover{border-color:var(--text-2);color:var(--text);}
+.brief-checkbox.active{border-color:var(--accent);background:var(--accent);color:var(--bg);}
+.brief-checkbox input{accent-color:var(--accent);}
+.brief-input,.brief-textarea{padding:14px 16px;background:var(--bg);border:1px solid var(--line-2);color:var(--text);font-family:var(--sans);font-size:0.9375rem;border-radius:10px;transition:border-color .2s;width:100%;}
+.brief-input:focus,.brief-textarea:focus{outline:none;border-color:var(--accent);}
+.brief-textarea{resize:vertical;min-height:100px;}
+.brief-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+@media(max-width:640px){.brief-row{grid-template-columns:1fr;}}
+.btn-mega{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:17px 26px;background:var(--accent);color:var(--bg);font-family:var(--display);font-size:0.8125rem;letter-spacing:0.02em;text-transform:uppercase;border-radius:100px;transition:transform .3s,background .2s;position:relative;overflow:hidden;width:100%;}
+.btn-mega::before{content:'';position:absolute;inset:0;background:var(--hot);transform:translateY(100%);transition:transform .4s;z-index:0;}
+.btn-mega:hover::before{transform:translateY(0);}
+.btn-mega span{position:relative;z-index:1;}
+.btn-mega .arrow{position:relative;z-index:1;transition:transform .3s;}
+.btn-mega:hover{transform:scale(1.02);}
+.btn-mega:hover .arrow{transform:translateX(6px);}
+.brief-note{font-family:var(--mono);font-size:0.6875rem;color:var(--muted);text-align:center;margin-top:16px;line-height:1.5;}
+.toast{position:fixed;bottom:28px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--accent);color:var(--bg);padding:14px 26px;font-family:var(--mono);font-size:0.8125rem;letter-spacing:0.05em;border-radius:100px;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:100;}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+.site-footer{background:var(--bg);padding:60px 0 32px;border-top:1px solid var(--line);}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px;margin-bottom:40px;}
+@media(max-width:760px){.footer-grid{grid-template-columns:1fr;gap:32px;}}
+.footer-col h4{font-family:var(--mono);font-size:0.625rem;font-weight:500;color:var(--muted);text-transform:uppercase;letter-spacing:0.15em;margin:0 0 16px;}
+.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:10px;}
+.footer-col a{font-size:0.875rem;color:var(--text-2);transition:color .2s;}
+.footer-col a:hover{color:var(--accent);}
+.footer-brand-text{font-size:0.875rem;color:var(--text-2);line-height:1.5;max-width:320px;margin-top:14px;}
+.footer-bottom{padding-top:24px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;}
+.footer-copy{font-family:var(--mono);font-size:0.6875rem;color:var(--muted);letter-spacing:0.08em;text-transform:uppercase;}
+.footer-credits{font-family:var(--serif);font-style:italic;font-weight:300;font-size:0.875rem;color:var(--text-2);}
+.footer-credits em{color:var(--accent);}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .9s cubic-bezier(0.19,1,0.22,1),transform .9s cubic-bezier(0.19,1,0.22,1);}
+.reveal.in{opacity:1;transform:none;}
+</style>
+</head>
+<body>
+<canvas class="noise" id="noise"></canvas>
+<header class="site-header">
+  <a href="/" class="logo"><span class="logo-mark"></span><span class="logo-text"><span class="logo-name">Andy.craft</span><span class="logo-sub">gositepro.ru</span></span></a>
+  <nav class="nav">
+    <ul class="nav-list">
+      <li><a href="/works/">Проекты</a></li>
+      <li><a href="/services">Услуги</a></li>
+      <li><a href="/process" style="color:var(--accent)">Процесс</a></li>
+    </ul>
+    <a href="#brief" class="nav-cta">Заполнить бриф</a>
+  </nav>
+</header>
+<main>
+<nav class="breadcrumbs container" aria-label="Хлебные крошки">
+  <ol><li><a href="/">Главная</a></li><li aria-current="page">Процесс</li></ol>
+</nav>
+<section class="process-hero">
+  <div class="container">
+    <h1 class="reveal">Как я <em>работаю</em></h1>
+    <p class="process-hero-desc reveal">7 этапов от первого созвона до запуска и поддержки. На каждом этапе вы знаете, что происходит, сколько это займёт и что нужно от вас. В конце страницы — бриф для расчёта стоимости вашего проекта.</p>
+  </div>
+</section>
+<section style="padding-top:0;">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="section-label">§ 01 — Этапы работы</div>
+      <h2 class="section-title">От брифа <em>до запуска</em></h2>
+    </div>
+    <div class="process-timeline">
+      <div class="process-step reveal"><span class="process-step-num">01</span><div class="process-step-body"><h3 class="process-step-title">Бриф и знакомство</h3><p class="process-step-desc">Созвон или переписка: узнаю о бизнесе, задачах, аудитории, конкурентах. Определяем стек (Tilda или чистый код), сроки, бюджет.</p><div class="process-step-need"><strong>Что нужно от вас:</strong>Рассказать о бизнесе и задачах. Показать примеры сайтов, которые нравятся.</div></div><div class="process-step-time"><span class="process-step-time-label">Длительность</span><span class="process-step-time-value">1 день</span></div></div>
+      <div class="process-step reveal"><span class="process-step-num">02</span><div class="process-step-body"><h3 class="process-step-title">Прототип и структура</h3><p class="process-step-desc">Собираю структуру страниц, прототип в Figma, UX-карту. Согласовываем логику: какие страницы нужны, как пользователь движется к заявке.</p><div class="process-step-need"><strong>Что нужно от вас:</strong>Согласовать структуру. Утвердить прототип.</div></div><div class="process-step-time"><span class="process-step-time-label">Длительность</span><span class="process-step-time-value">1 день</span></div></div>
+      <div class="process-step reveal"><span class="process-step-num">03</span><div class="process-step-body"><h3 class="process-step-title">Дизайн</h3><p class="process-step-desc">Дизайн в Zero Block или Figma под ваш бренд: цвета, типографика, компоненты. Утверждаем с 1–2 итерациями правок.</p><div class="process-step-need"><strong>Что нужно от вас:</strong>Логотип, фирменные цвета, фото продукции/услуг. Согласовать дизайн.</div></div><div class="process-step-time"><span class="process-step-time-label">Длительность</span><span class="process-step-time-value">2 дня</span></div></div>
+      <div class="process-step reveal"><span class="process-step-num">04</span><div class="process-step-body"><h3 class="process-step-title">Разработка</h3><p class="process-step-desc">Сборка в Tilda или вёрстка на чистом коде. Интеграции: CRM, оплата, аналитика, Telegram. Адаптив под все устройства.</p><div class="process-step-need"><strong>Что нужно от вас:</strong>Доступы к CRM, платёжным системам. Оперативные ответы на вопросы.</div></div><div class="process-step-time"><span class="process-step-time-label">Длительность</span><span class="process-step-time-value">2–4 дня</span></div></div>
+      <div class="process-step reveal"><span class="process-step-num">05</span><div class="process-step-body"><h3 class="process-step-title">Контент</h3><p class="process-step-desc">Тексты для страниц: описания услуг, преимущества, FAQ. Обработка фото. SEO-оптимизация: мета-теги, микроразметка.</p><div class="process-step-need"><strong>Что нужно от вас:</strong>Материалы о бизнесе, фото, отзывы клиентов. Согласовать тексты.</div></div><div class="process-step-time"><span class="process-step-time-label">Длительность</span><span class="process-step-time-value">1–2 дня</span></div></div>
+      <div class="process-step reveal"><span class="process-step-num">06</span><div class="process-step-body"><h3 class="process-step-title">Тестирование и запуск</h3><p class="process-step-desc">Проверка на 5+ устройствах, формы, адаптив, скорость. Настройка домена, SSL, Яндекс.Метрики с целями. Передача доступов.</p><div class="process-step-need"><strong>Что нужно от вас:</strong>Проверить сайт перед запуском. Подтвердить запуск.</div></div><div class="process-step-time"><span class="process-step-time-label">Длительность</span><span class="process-step-time-value">1 день</span></div></div>
+      <div class="process-step reveal"><span class="process-step-num">07</span><div class="process-step-body"><h3 class="process-step-title">Поддержка</h3><p class="process-step-desc">Первые 30 дней — бесплатные правки. Дальше — абонемент от 5 000 ₽/мес или разовые задачи. Обучение персонала, отчёты по аналитике.</p><div class="process-step-need"><strong>Что нужно от вас:</strong>Обратная связь по работе сайта. Задачи на доработки.</div></div><div class="process-step-time"><span class="process-step-time-label">Длительность</span><span class="process-step-time-value">30 дней+</span></div></div>
+    </div>
+  </div>
+</section>
+<section class="brief" id="brief">
+  <div class="container">
+    <div class="section-head reveal" style="text-align:center;">
+      <div class="section-label" style="justify-content:center;">§ 02 — Бриф</div>
+      <h2 class="section-title">Расскажите о <em>вашем проекте</em></h2>
+      <p class="section-subtitle" style="margin:0 auto;">Заполните бриф — информация отправится мне в MAX. Отвечу в течение 2 часов в рабочее время с расчётом стоимости и сроками.</p>
+    </div>
+    <div class="brief-wrap reveal">
+      <form class="brief-form" id="briefForm" novalidate>
+        <h3 class="brief-title">Бриф на <em>создание сайта</em></h3>
+        <p class="brief-subtitle">Все поля необязательны — заполните то, что знаете. Остальное обсудим в переписке.</p>
+        <div class="brief-grid">
+          <div class="brief-field">
+            <label>Тип сайта *</label>
+            <div class="brief-options" data-brief="type">
+              <button type="button" class="brief-option active" data-value="Лендинг">Лендинг <small>1–3 экрана</small></button>
+              <button type="button" class="brief-option" data-value="Корпоративный">Корпоративный <small>до 15 стр.</small></button>
+              <button type="button" class="brief-option" data-value="Магазин">Магазин <small>с каталогом</small></button>
+              <button type="button" class="brief-option" data-value="Многостраничный">Многостраничный <small>без каталога</small></button>
+            </div>
+          </div>
+          <div class="brief-field">
+            <label>Стек</label>
+            <div class="brief-options" data-brief="stack">
+              <button type="button" class="brief-option active" data-value="Tilda">Tilda <small>быстрый старт</small></button>
+              <button type="button" class="brief-option" data-value="Чистый код">Чистый код <small>максимум контроля</small></button>
+              <button type="button" class="brief-option" data-value="Не знаю">Не знаю <small>подскажите</small></button>
+            </div>
+          </div>
+          <div class="brief-field">
+            <label>Бюджет</label>
+            <div class="brief-options" data-brief="budget">
+              <button type="button" class="brief-option active" data-value="До 20 000 ₽">До 20 000 ₽</button>
+              <button type="button" class="brief-option" data-value="20–50 000 ₽">20–50 000 ₽</button>
+              <button type="button" class="brief-option" data-value="50–100 000 ₽">50–100 000 ₽</button>
+              <button type="button" class="brief-option" data-value="Больше 100 000 ₽">Больше 100 000 ₽</button>
+            </div>
+          </div>
+          <div class="brief-field">
+            <label>Когда нужен сайт</label>
+            <div class="brief-options" data-brief="deadline">
+              <button type="button" class="brief-option active" data-value="Срочно">Срочно <small>до 2 недель</small></button>
+              <button type="button" class="brief-option" data-value="В течение месяца">В течение месяца</button>
+              <button type="button" class="brief-option" data-value="Не спешу">Не спешу <small>2–3 месяца</small></button>
+            </div>
+          </div>
+          <div class="brief-field">
+            <label>Что должно быть на сайте</label>
+            <div class="brief-checkboxes" data-brief="features">
+              <label class="brief-checkbox" data-value="Каталог"><input type="checkbox"><span>Каталог</span></label>
+              <label class="brief-checkbox" data-value="Онлайн-оплата"><input type="checkbox"><span>Онлайн-оплата</span></label>
+              <label class="brief-checkbox" data-value="Интеграция CRM"><input type="checkbox"><span>Интеграция CRM</span></label>
+              <label class="brief-checkbox" data-value="Второй язык"><input type="checkbox"><span>Второй язык</span></label>
+              <label class="brief-checkbox" data-value="Аналитика"><input type="checkbox"><span>Аналитика</span></label>
+              <label class="brief-checkbox" data-value="Формы заявок"><input type="checkbox"><span>Формы заявок</span></label>
+            </div>
+          </div>
+          <div class="brief-row">
+            <div class="brief-field"><label for="brief-name">Имя *</label><input type="text" class="brief-input" id="brief-name" name="name" required placeholder="Как к вам обращаться"></div>
+            <div class="brief-field"><label for="brief-contact">Телефон или Telegram *</label><input type="text" class="brief-input" id="brief-contact" name="contact" required placeholder="+7... или @ник"></div>
+          </div>
+          <div class="brief-field"><label for="brief-desc">Расскажите о бизнесе</label><textarea class="brief-textarea" id="brief-desc" name="description" placeholder="Чем занимаетесь, какая задача у сайта, что хотите получить..."></textarea></div>
+          <button type="submit" class="btn-mega"><span>Отправить бриф в MAX</span><span class="arrow">→</span></button>
+          <p class="brief-note">Бриф откроется в MAX — вставьте скопированный текст в сообщение. Отвечу в течение 2 часов в рабочее время.</p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a href="/" class="logo"><span class="logo-mark"></span><span class="logo-text"><span class="logo-name">Andy.craft</span><span class="logo-sub">gositepro.ru</span></span></a>
+        <p class="footer-brand-text">Индивидуальный веб-разработчик. Создаю сайты, которые работают на бизнес — от брифа до запуска и далее.</p>
+      </div>
+      <div class="footer-col"><h4>Разделы</h4><ul><li><a href="/works/">Проекты</a></li><li><a href="/services">Услуги</a></li><li><a href="/process">Процесс</a></li><li><a href="/#faq">Вопросы</a></li></ul></div>
+      <div class="footer-col"><h4>Связь</h4><ul><li><a href="https://t.me/Andrey101090" target="_blank" rel="noopener">Telegram · @Andrey101090</a></li><li><a href="https://wa.me/79773087655" target="_blank" rel="noopener">WhatsApp · +7 977 308-76-55</a></li><li><a href="https://max.ru/u/f9LHodD0cOK_9WEEOScW1Ku-PW2GXywiwMVo05vq1VqOA1x8RciLvuZ_-qM" target="_blank" rel="noopener">MAX</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span class="footer-copy">© 2026 gositepro.ru · Андрей · Andy.craft</span><span class="footer-credits">Сделано с <em>вниманием</em> к деталям</span></div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+const noise=document.getElementById('noise'),nctx=noise.getContext('2d');
+function resizeN(){noise.width=window.innerWidth;noise.height=window.innerHeight;}resizeN();window.addEventListener('resize',resizeN);
+function drawN(){const w=noise.width,h=noise.height,img=nctx.createImageData(w,h),d=img.data;for(let i=0;i<d.length;i+=4){const v=Math.random()*255;d[i]=d[i+1]=d[i+2]=v;d[i+3]=255;}nctx.putImageData(img,0,0);}
+let nt=0;(function loop(){nt++;if(nt%3===0)drawN();requestAnimationFrame(loop);})();drawN();
+const io=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:0.1});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.querySelectorAll('.brief-options').forEach(group=>{
+  group.querySelectorAll('.brief-option').forEach(opt=>{
+    opt.addEventListener('click',()=>{
+      group.querySelectorAll('.brief-option').forEach(o=>o.classList.remove('active'));
+      opt.classList.add('active');
+    });
+  });
+});
+document.querySelectorAll('.brief-checkbox').forEach(cb=>{
+  cb.addEventListener('click',()=>{
+    cb.classList.toggle('active');
+    cb.querySelector('input').checked=cb.classList.contains('active');
+  });
+});
+const MAX_URL='https://max.ru/u/f9LHodD0cOK_9WEEOScW1Ku-PW2GXywiwMVo05vq1VqOA1x8RciLvuZ_-qM';
+const toast=document.getElementById('toast');let toastTimer;
+function showToast(t){toast.textContent=t;toast.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.classList.remove('show'),3500);}
+document.getElementById('briefForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const name=document.getElementById('brief-name').value.trim();
+  const contact=document.getElementById('brief-contact').value.trim();
+  if(!name||!contact){showToast('Заполните имя и контакт');return;}
+  const type=document.querySelector('[data-brief="type"] .brief-option.active').dataset.value;
+  const stack=document.querySelector('[data-brief="stack"] .brief-option.active').dataset.value;
+  const budget=document.querySelector('[data-brief="budget"] .brief-option.active').dataset.value;
+  const deadline=document.querySelector('[data-brief="deadline"] .brief-option.active').dataset.value;
+  const features=[...document.querySelectorAll('.brief-checkbox.active')].map(cb=>cb.dataset.value);
+  const desc=document.getElementById('brief-desc').value.trim();
+  let brief=`Здравствуйте! Я с сайта gositepro.ru, заполнил(а) бриф на создание сайта.\n\n`;
+  brief+=`👤 Имя: ${name}\n`;
+  brief+=`📞 Контакт: ${contact}\n`;
+  brief+=`📋 Тип сайта: ${type}\n`;
+  brief+=`🔧 Стек: ${stack}\n`;
+  brief+=`💰 Бюджет: ${budget}\n`;
+  brief+=`⏰ Срок: ${deadline}\n`;
+  if(features.length)brief+=`⭐ Что нужно: ${features.join(', ')}\n`;
+  if(desc)brief+=`\n📝 О бизнесе:\n${desc}\n`;
+  brief+=`\nЖду расчёт стоимости и сроки. Спасибо!`;
+  navigator.clipboard.writeText(brief).then(()=>{
+    showToast('Бриф скопирован! Вставьте его в сообщение в MAX');
+    window.open(MAX_URL,'_blank','noopener');
+  }).catch(()=>{
+    showToast('Открываю MAX — опишите задачу в сообщении');
+    window.open(MAX_URL,'_blank','noopener');
+  });
+});
+</script>
+</body>
+</html>

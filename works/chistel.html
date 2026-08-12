@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0A0A0A">
+<title>Кейс Чистэль — сайт для химчистки мебели в Москве | Andy.craft</title>
+<meta name="description" content="Как за 9 дней был создан сайт на Tilda для выездной химчистки мебели. Локальный SEO, услуги с ценами, отзывы из Яндекс Карт с рейтингом 4.9.">
+<meta name="author" content="Andy.craft · Андрей">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://gositepro.ru/works/chistel">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Andy.craft">
+<meta property="og:title" content="Кейс Чистэль — сайт для химчистки мебели в Москве">
+<meta property="og:description" content="Tilda, локальный SEO, отзывы из Яндекс Карт. 9 дней.">
+<meta property="og:url" content="https://gositepro.ru/works/chistel">
+<meta property="og:image" content="https://gositepro.ru/images/chistel.jpg">
+<link rel="icon" type="image/svg+xml" href='data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><circle cx="16" cy="16" r="15" fill="none" stroke="%23D4FF47" stroke-width="1.5"/><text x="16" y="21" font-family="Arial" font-size="18" font-weight="900" fill="%23D4FF47" text-anchor="middle">A</text></svg>'>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=JetBrains+Mono:wght@300;400;500&family=Archivo+Black&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Кейс Чистэль — сайт для химчистки мебели в Москве","author":{"@type":"Person","name":"Андрей"},"publisher":{"@type":"Organization","name":"Andy.craft"},"datePublished":"2026-03-18","image":"https://gositepro.ru/images/chistel.jpg","mainEntityOfPage":"https://gositepro.ru/works/chistel"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://gositepro.ru/"},{"@type":"ListItem","position":2,"name":"Проекты","item":"https://gositepro.ru/works/"},{"@type":"ListItem","position":3,"name":"Чистэль","item":"https://gositepro.ru/works/chistel"}]}</script>
+<style>
+:root{--bg:#0A0A0A;--bg-2:#111;--bg-3:#181818;--line:#222;--line-2:#2F2F2F;--text:#F5F1E8;--text-2:#B5AFA3;--muted:#6B6660;--accent:#D4FF47;--hot:#FF4F9A;--serif:'Fraunces',Georgia,serif;--sans:'Space Grotesk',system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace;--display:'Archivo Black',sans-serif;}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:var(--sans);color:var(--text);background:var(--bg);line-height:1.5;font-weight:400;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+img,svg{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit;}
+h1,h2,h3{font-family:var(--sans);font-weight:700;letter-spacing:-0.02em;line-height:1.05;}
+em{font-family:var(--serif);font-style:italic;font-weight:300;text-transform:none;letter-spacing:-0.01em;color:var(--accent);}
+p{margin:0 0 1rem;}
+.container{max-width:1320px;margin:0 auto;padding:0 40px;}
+@media(max-width:760px){.container{padding:0 20px;}}
+.noise{position:fixed;inset:0;pointer-events:none;z-index:100;opacity:0.035;mix-blend-mode:overlay;}
+.site-header{position:fixed;inset:0 0 auto 0;z-index:50;padding:20px 40px;display:flex;align-items:center;justify-content:space-between;backdrop-filter:blur(14px);background:rgba(10,10,10,0.6);border-bottom:1px solid var(--line);}
+@media(max-width:760px){.site-header{padding:14px 20px;}}
+.logo{display:flex;align-items:center;gap:12px;}
+.logo-mark{width:36px;height:36px;position:relative;}
+.logo-mark::before{content:'';position:absolute;inset:0;border:1.5px solid var(--accent);border-radius:50%;animation:spin 20s linear infinite;}
+@keyframes spin{to{transform:rotate(360deg);}}
+.logo-mark::after{content:'A';position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:1rem;color:var(--accent);}
+.logo-text{display:flex;flex-direction:column;line-height:1;}
+.logo-name{font-family:var(--display);font-size:0.9375rem;letter-spacing:-0.01em;}
+.logo-sub{font-family:var(--mono);font-size:0.5625rem;color:var(--muted);margin-top:3px;letter-spacing:0.2em;text-transform:uppercase;}
+.nav{display:flex;align-items:center;gap:28px;}
+.nav-list{display:flex;gap:28px;list-style:none;}
+.nav-list a{font-size:0.875rem;font-weight:500;color:var(--text-2);transition:color .2s;}
+.nav-list a:hover{color:var(--text);}
+.nav-cta{padding:11px 20px;background:var(--accent);color:var(--bg);font-family:var(--mono);font-size:0.6875rem;font-weight:500;letter-spacing:0.15em;text-transform:uppercase;border-radius:100px;transition:transform .2s,background .2s;}
+.nav-cta:hover{background:var(--text);transform:scale(1.05);}
+@media(max-width:920px){.nav-list{display:none;}}
+.breadcrumbs{padding:110px 0 0;font-family:var(--mono);font-size:0.6875rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);}
+.breadcrumbs ol{list-style:none;display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+.breadcrumbs a{color:var(--text-2);transition:color .2s;}
+.breadcrumbs a:hover{color:var(--accent);}
+.breadcrumbs li{display:flex;align-items:center;gap:10px;}
+.breadcrumbs li:not(:last-child)::after{content:'→';color:var(--line-2);}
+.breadcrumbs li[aria-current]{color:var(--accent);}
+.case-hero{padding:40px 0 80px;}
+.case-hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;}
+@media(max-width:960px){.case-hero-grid{grid-template-columns:1fr;gap:40px;}}
+.case-meta{display:flex;align-items:center;gap:14px;margin-bottom:24px;font-family:var(--mono);font-size:0.6875rem;color:var(--text-2);letter-spacing:0.15em;text-transform:uppercase;flex-wrap:wrap;}
+.case-tag{display:inline-flex;padding:6px 12px;background:var(--bg-2);border:1px solid var(--line-2);border-radius:100px;font-family:var(--mono);font-size:0.625rem;color:var(--accent);text-transform:uppercase;letter-spacing:0.1em;}
+.case-title{font-family:var(--display);font-size:clamp(2rem,5vw,3.5rem);line-height:0.95;letter-spacing:-0.03em;text-transform:uppercase;margin-bottom:24px;}
+.case-title em{font-family:var(--serif);font-style:italic;font-weight:300;text-transform:none;color:var(--accent);font-size:0.9em;}
+.case-lead{font-family:var(--serif);font-weight:300;font-size:1.125rem;line-height:1.55;color:var(--text-2);margin-bottom:32px;max-width:520px;}
+.case-links{display:flex;gap:12px;flex-wrap:wrap;}
+.btn-mega{display:inline-flex;align-items:center;gap:12px;padding:17px 26px;background:var(--accent);color:var(--bg);font-family:var(--display);font-size:0.8125rem;letter-spacing:0.02em;text-transform:uppercase;border-radius:100px;transition:transform .3s,background .2s;position:relative;overflow:hidden;}
+.btn-mega::before{content:'';position:absolute;inset:0;background:var(--hot);transform:translateY(100%);transition:transform .4s;z-index:0;}
+.btn-mega:hover::before{transform:translateY(0);}
+.btn-mega span{position:relative;z-index:1;}
+.btn-mega .arrow{position:relative;z-index:1;transition:transform .3s;}
+.btn-mega:hover{transform:scale(1.03);}
+.btn-mega:hover .arrow{transform:translateX(6px);}
+.btn-ghost{padding:17px 24px;border:1px solid var(--line-2);color:var(--text);font-family:var(--mono);font-size:0.75rem;letter-spacing:0.1em;text-transform:uppercase;border-radius:100px;transition:border-color .2s,background .2s;}
+.btn-ghost:hover{border-color:var(--accent);background:var(--bg-2);}
+.case-image{position:relative;aspect-ratio:4/3;border-radius:16px;overflow:hidden;background:var(--bg-2);border:1px solid var(--line);box-shadow:0 40px 100px rgba(0,0,0,0.4);}
+.case-image-img{width:100%;height:100%;object-fit:cover;filter:contrast(1.05) saturate(0.95);}
+.case-image::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,transparent 40%,rgba(212,255,71,0.1));pointer-events:none;}
+.case-image-badge{position:absolute;top:20px;right:20px;padding:8px 14px;background:var(--accent);color:var(--bg);font-family:var(--mono);font-size:0.625rem;font-weight:500;letter-spacing:0.15em;text-transform:uppercase;border-radius:100px;z-index:2;}
+.case-image-caption{position:absolute;bottom:20px;left:20px;right:20px;padding:14px 18px;background:rgba(10,10,10,0.85);backdrop-filter:blur(10px);border:1px solid var(--line-2);border-radius:10px;font-family:var(--mono);font-size:0.6875rem;color:var(--text-2);display:flex;justify-content:space-between;gap:12px;align-items:center;z-index:2;}
+.dot-live{width:6px;height:6px;border-radius:50%;background:var(--accent);animation:pulse 2s infinite;}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(212,255,71,0.7);}70%{box-shadow:0 0 0 10px rgba(212,255,71,0);}100%{box-shadow:0 0 0 0 rgba(212,255,71,0);}}
+section{padding:100px 0;position:relative;}
+@media(max-width:760px){section{padding:70px 0;}}
+.section-label{display:inline-flex;align-items:center;gap:12px;font-family:var(--mono);font-size:0.6875rem;color:var(--accent);text-transform:uppercase;letter-spacing:0.2em;margin-bottom:20px;}
+.section-label::before{content:'';width:28px;height:1px;background:var(--accent);}
+.section-head{margin-bottom:56px;}
+.section-title{margin-bottom:16px;}
+.section-subtitle{font-family:var(--serif);font-style:italic;font-weight:300;font-size:1.125rem;color:var(--text-2);line-height:1.55;max-width:640px;}
+.passport-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;}
+@media(max-width:1000px){.passport-grid{grid-template-columns:repeat(3,1fr);}}
+@media(max-width:560px){.passport-grid{grid-template-columns:repeat(2,1fr);}}
+.passport-item{background:var(--bg-2);padding:28px 24px;display:flex;flex-direction:column;gap:8px;min-height:120px;}
+.passport-item-label{font-family:var(--mono);font-size:0.625rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.15em;}
+.passport-item-value{font-family:var(--display);font-size:1.25rem;color:var(--text);letter-spacing:-0.02em;line-height:1.2;}
+.passport-item-sub{font-family:var(--mono);font-size:0.6875rem;color:var(--text-2);line-height:1.4;margin-top:auto;}
+.task{background:var(--bg-2);border-bottom:1px solid var(--line);}
+.task-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:60px;align-items:start;}
+@media(max-width:860px){.task-grid{grid-template-columns:1fr;gap:32px;}}
+.task-quote{border-left:2px solid var(--accent);padding:4px 0 4px 28px;font-family:var(--serif);font-weight:300;font-size:clamp(1.25rem,2vw,1.75rem);line-height:1.4;color:var(--text);}
+.task-quote em{color:var(--accent);}
+.task-author{margin-top:24px;padding-left:28px;font-family:var(--mono);font-size:0.75rem;color:var(--muted);text-transform:uppercase;}
+.task-problems{display:flex;flex-direction:column;gap:16px;}
+.task-problem{padding:20px;background:var(--bg);border:1px solid var(--line);border-radius:12px;display:flex;gap:16px;align-items:flex-start;}
+.task-problem-num{font-family:var(--display);font-size:1.5rem;color:var(--accent);line-height:1;flex-shrink:0;}
+.task-problem-text{font-size:0.9375rem;color:var(--text-2);line-height:1.5;}
+.task-problem-text strong{color:var(--text);font-weight:500;}
+.process{background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.process-list{display:flex;flex-direction:column;border-top:1px solid var(--line);}
+.process-step{display:grid;grid-template-columns:120px 1fr 180px;gap:32px;padding:32px 24px;border-bottom:1px solid var(--line);align-items:start;transition:background .3s,padding .3s;position:relative;}
+.process-step:hover{background:var(--bg-3);padding-left:32px;}
+.process-step::before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--accent);transform:scaleY(0);transform-origin:top;transition:transform .4s;}
+.process-step:hover::before{transform:scaleY(1);}
+.process-step-num{font-family:var(--display);font-size:2.5rem;line-height:1;color:var(--accent);}
+.process-step-body{display:flex;flex-direction:column;gap:10px;}
+.process-step-title{font-family:var(--serif);font-weight:400;font-size:1.375rem;line-height:1.2;text-transform:none;}
+.process-step-desc{font-size:0.875rem;color:var(--text-2);line-height:1.6;max-width:640px;}
+.process-step-tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px;}
+.process-step-tags span{font-family:var(--mono);font-size:0.625rem;padding:3px 9px;border:1px solid var(--line-2);border-radius:100px;color:var(--text-2);}
+.process-step-day{display:flex;flex-direction:column;gap:4px;align-self:flex-start;}
+.process-step-day-label{font-family:var(--mono);font-size:0.5625rem;color:var(--muted);text-transform:uppercase;}
+.process-step-day-value{font-family:var(--mono);font-size:0.8125rem;color:var(--text);}
+.process-step-day-bar{margin-top:6px;height:4px;background:var(--line-2);border-radius:2px;overflow:hidden;width:140px;}
+.process-step-day-bar-fill{height:100%;background:var(--accent);}
+@media(max-width:860px){.process-step{grid-template-columns:60px 1fr;gap:16px;}.process-step-num{font-size:2rem;}.process-step-day{grid-column:2;justify-self:start;}}
+@media(max-width:560px){.process-step{grid-template-columns:1fr;}.process-step-num{font-size:1.5rem;}.process-step-day{grid-column:1;}}
+.process-total{margin-top:40px;padding:28px 32px;background:var(--bg);border:1px dashed var(--line-2);border-radius:14px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;}
+.process-total-text{font-family:var(--serif);font-style:italic;font-weight:300;font-size:1rem;color:var(--text-2);max-width:560px;line-height:1.5;}
+.process-total-text strong{color:var(--accent);font-style:normal;font-family:var(--display);font-size:1.5rem;display:block;margin-bottom:4px;}
+.solutions-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+@media(max-width:900px){.solutions-grid{grid-template-columns:1fr;}}
+.solution-card{background:var(--bg-2);border:1px solid var(--line);border-radius:16px;padding:32px 28px;display:flex;flex-direction:column;gap:16px;min-height:320px;transition:border-color .3s,transform .4s;}
+.solution-card:hover{border-color:var(--accent);transform:translateY(-6px);}
+.solution-num{font-family:var(--display);font-size:2rem;color:var(--accent);line-height:1;}
+.solution-icon{width:44px;height:44px;border:1.5px solid var(--accent);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.375rem;}
+.solution-title{font-family:var(--serif);font-weight:400;font-size:1.375rem;line-height:1.2;text-transform:none;}
+.solution-desc{font-size:0.875rem;color:var(--text-2);line-height:1.55;flex-grow:1;}
+.solution-tech{font-family:var(--mono);font-size:0.6875rem;color:var(--accent);padding-top:12px;border-top:1px solid var(--line);}
+.client-services{background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.client-services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+@media(max-width:900px){.client-services-grid{grid-template-columns:1fr;}}
+.client-service-card{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:32px 28px;display:flex;flex-direction:column;gap:16px;position:relative;transition:border-color .3s,transform .4s;}
+.client-service-card:hover{border-color:var(--accent);transform:translateY(-6px);}
+.client-service-badge{position:absolute;top:16px;right:16px;padding:5px 10px;background:var(--hot);color:var(--bg);font-family:var(--mono);font-size:0.5625rem;font-weight:500;letter-spacing:0.15em;text-transform:uppercase;border-radius:100px;}
+.client-service-icon{width:56px;height:56px;border:1.5px solid var(--accent);border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:1.75rem;}
+.client-service-title{font-family:var(--serif);font-weight:400;font-size:1.375rem;line-height:1.2;text-transform:none;}
+.client-service-desc{font-size:0.875rem;color:var(--text-2);line-height:1.55;flex-grow:1;}
+.client-service-price{font-family:var(--display);font-size:1.75rem;color:var(--accent);padding-top:12px;border-top:1px solid var(--line);}
+.client-service-price small{font-size:0.875rem;color:var(--text-2);font-family:var(--mono);font-weight:400;}
+.yandex-reviews{padding:100px 0;border-bottom:1px solid var(--line);}
+.yandex-header{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-bottom:40px;flex-wrap:wrap;}
+.yandex-rating{display:flex;align-items:center;gap:16px;}
+.yandex-rating-num{font-family:var(--display);font-size:3.5rem;color:var(--accent);line-height:1;}
+.yandex-rating-meta{display:flex;flex-direction:column;gap:4px;}
+.yandex-rating-stars{color:var(--accent);font-size:1.25rem;letter-spacing:0.1em;}
+.yandex-rating-count{font-family:var(--mono);font-size:0.75rem;color:var(--text-2);text-transform:uppercase;}
+.yandex-badge-top{display:inline-flex;padding:6px 12px;background:var(--bg-2);border:1px solid var(--line-2);border-radius:100px;font-family:var(--mono);font-size:0.625rem;color:var(--accent);text-transform:uppercase;letter-spacing:0.1em;}
+.yandex-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+@media(max-width:900px){.yandex-grid{grid-template-columns:1fr;}}
+.yandex-card{background:var(--bg-2);border:1px solid var(--line);border-radius:14px;padding:28px 24px;display:flex;flex-direction:column;gap:16px;transition:border-color .3s;}
+.yandex-card:hover{border-color:var(--accent);}
+.yandex-card-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;}
+.yandex-author{display:flex;align-items:center;gap:12px;}
+.yandex-avatar{width:40px;height:40px;border-radius:50%;background:var(--accent);color:var(--bg);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:0.875rem;flex-shrink:0;}
+.yandex-name{font-family:var(--display);font-size:0.875rem;}
+.yandex-date{font-family:var(--mono);font-size:0.625rem;color:var(--muted);text-transform:uppercase;margin-top:3px;}
+.yandex-stars{color:var(--accent);font-size:0.875rem;letter-spacing:0.1em;}
+.yandex-text{font-size:0.875rem;color:var(--text-2);line-height:1.6;flex-grow:1;}
+.yandex-badge{display:inline-flex;align-self:flex-start;padding:4px 10px;background:var(--bg-3);border:1px solid var(--line-2);border-radius:100px;font-family:var(--mono);font-size:0.5625rem;color:var(--accent);text-transform:uppercase;letter-spacing:0.1em;}
+.result-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;}
+@media(max-width:900px){.result-grid{grid-template-columns:1fr 1fr;}}
+@media(max-width:520px){.result-grid{grid-template-columns:1fr;}}
+.result-item{background:var(--bg-2);padding:32px 24px;display:flex;flex-direction:column;gap:10px;min-height:160px;transition:background .3s;}
+.result-item:hover{background:var(--bg-3);}
+.result-num{font-family:var(--display);font-size:clamp(2rem,5vw,3rem);color:var(--accent);line-height:1;}
+.result-label{font-family:var(--mono);font-size:0.625rem;color:var(--muted);text-transform:uppercase;}
+.result-desc{font-size:0.8125rem;color:var(--text-2);line-height:1.5;margin-top:auto;}
+.review-block{background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.review-wrap{display:grid;grid-template-columns:1fr 2fr;gap:60px;align-items:center;}
+@media(max-width:860px){.review-wrap{grid-template-columns:1fr;gap:32px;}}
+.review-avatar-wrap{display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center;}
+.review-avatar{width:100px;height:100px;border-radius:50%;background:var(--accent);color:var(--bg);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:2rem;border:3px solid var(--bg-2);box-shadow:0 0 0 1px var(--accent);}
+.review-name{font-family:var(--display);font-size:1.125rem;}
+.review-role{font-family:var(--mono);font-size:0.6875rem;color:var(--muted);text-transform:uppercase;margin-top:4px;}
+.review-quote{font-family:var(--serif);font-weight:300;font-size:clamp(1.25rem,2vw,1.75rem);line-height:1.45;color:var(--text);position:relative;padding-left:40px;}
+.review-quote::before{content:'"';position:absolute;left:-8px;top:-20px;font-family:var(--display);font-size:7rem;color:var(--accent);opacity:0.3;line-height:1;}
+.other-cases{padding:100px 0;background:var(--bg);border-bottom:1px solid var(--line);}
+.cases-track{display:flex;gap:20px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;padding:20px 40px 40px;margin:0 -40px;}
+.cases-track::-webkit-scrollbar{display:none;}
+.case-slide{flex:0 0 360px;min-height:500px;border-radius:16px;position:relative;overflow:hidden;scroll-snap-align:start;cursor:pointer;transition:transform .4s;isolation:isolate;border:1px solid var(--line);}
+@media(max-width:760px){.case-slide{flex:0 0 85vw;min-height:440px;}.cases-track{padding:16px 20px 32px;margin:0 -20px;}}
+.case-slide:hover{transform:translateY(-8px);}
+.case-slide.current{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent);}
+.case-slide-img{position:absolute;inset:0;background-size:cover;background-position:center;transition:transform .8s;z-index:0;}
+.case-slide:hover .case-slide-img{transform:scale(1.08);}
+.case-slide::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,0.1) 0%,rgba(10,10,10,0.3) 40%,rgba(10,10,10,0.9) 100%);z-index:1;}
+.case-slide-content{position:absolute;inset:0;z-index:2;padding:24px;display:flex;flex-direction:column;}
+.case-slide-top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:auto;gap:10px;}
+.case-slide-badge{padding:5px 10px;background:rgba(10,10,10,0.6);backdrop-filter:blur(8px);font-family:var(--mono);font-size:0.5625rem;text-transform:uppercase;border-radius:100px;color:var(--text-2);border:1px solid var(--line-2);}
+.case-slide.current .case-slide-badge{background:var(--accent);color:var(--bg);border-color:var(--accent);}
+.case-slide-num{font-family:var(--mono);font-size:0.625rem;color:var(--text-2);}
+.case-slide-bottom{display:flex;flex-direction:column;gap:10px;}
+.case-slide-niche{font-family:var(--mono);font-size:0.625rem;color:var(--accent);text-transform:uppercase;}
+.case-slide-title{font-family:var(--serif);font-weight:400;font-size:1.375rem;line-height:1.15;color:var(--text);text-transform:none;}
+.case-slide-title em{color:var(--accent);}
+.case-slide-footer{display:flex;justify-content:space-between;align-items:center;padding-top:12px;border-top:1px solid rgba(255,255,255,0.15);font-family:var(--mono);font-size:0.625rem;color:var(--text-2);text-transform:uppercase;}
+.case-slide-footer .arrow-go{display:inline-flex;align-items:center;gap:6px;color:var(--accent);}
+.case-slide-footer .arrow-go::after{content:'→';transition:transform .3s;}
+.case-slide:hover .case-slide-footer .arrow-go::after{transform:translateX(4px);}
+.cases-nav{display:flex;justify-content:space-between;align-items:center;padding:20px 40px 0;margin:0 -40px;}
+@media(max-width:760px){.cases-nav{padding:16px 20px 0;margin:0 -20px;}}
+.cases-arrows{display:flex;gap:8px;}
+.cases-arrow{width:44px;height:44px;border:1px solid var(--line-2);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:1rem;color:var(--text-2);transition:all .25s;}
+.cases-arrow:hover{border-color:var(--accent);color:var(--accent);background:var(--bg-2);}
+.cases-counter{font-family:var(--mono);font-size:0.75rem;color:var(--text-2);text-transform:uppercase;display:flex;align-items:center;gap:10px;}
+.cases-counter-current{color:var(--accent);font-family:var(--display);font-size:1.125rem;}
+.case-cta{padding:120px 0;background:var(--bg-2);border-top:1px solid var(--line);}
+.case-cta-wrap{max-width:860px;margin:0 auto;text-align:center;}
+.case-cta-title{font-family:var(--display);font-size:clamp(2rem,5vw,4rem);line-height:0.95;text-transform:uppercase;margin-bottom:20px;}
+.case-cta-title em{font-family:var(--serif);font-style:italic;font-weight:300;text-transform:none;color:var(--accent);}
+.case-cta-desc{font-family:var(--serif);font-style:italic;font-weight:300;font-size:1.125rem;color:var(--text-2);line-height:1.55;margin-bottom:32px;}
+.case-cta-buttons{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;}
+.site-footer{background:var(--bg);padding:60px 0 32px;border-top:1px solid var(--line);}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px;margin-bottom:40px;}
+@media(max-width:760px){.footer-grid{grid-template-columns:1fr;gap:32px;}}
+.footer-col h4{font-family:var(--mono);font-size:0.625rem;font-weight:500;color:var(--muted);text-transform:uppercase;margin:0 0 16px;}
+.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:10px;}
+.footer-col a{font-size:0.875rem;color:var(--text-2);transition:color .2s;}
+.footer-col a:hover{color:var(--accent);}
+.footer-brand-text{font-size:0.875rem;color:var(--text-2);line-height:1.5;max-width:320px;margin-top:14px;}
+.footer-bottom{padding-top:24px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;}
+.footer-copy{font-family:var(--mono);font-size:0.6875rem;color:var(--muted);text-transform:uppercase;}
+.footer-credits{font-family:var(--serif);font-style:italic;font-weight:300;font-size:0.875rem;color:var(--text-2);}
+.footer-credits em{color:var(--accent);}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .9s cubic-bezier(0.19,1,0.22,1),transform .9s cubic-bezier(0.19,1,0.22,1);}
+.reveal.in{opacity:1;transform:none;}
+.reveal-delay-1{transition-delay:0.1s;}.reveal-delay-2{transition-delay:0.2s;}.reveal-delay-3{transition-delay:0.3s;}
+</style>
+</head>
+<body>
+<canvas class="noise" id="noise"></canvas>
+<header class="site-header">
+  <a href="/" class="logo"><span class="logo-mark"></span><span class="logo-text"><span class="logo-name">Andy.craft</span><span class="logo-sub">gositepro.ru</span></span></a>
+  <nav class="nav">
+    <ul class="nav-list"><li><a href="/works/" style="color:var(--accent)">Проекты</a></li><li><a href="/services">Услуги</a></li><li><a href="/process">Процесс</a></li></ul>
+    <a href="/#contact" class="nav-cta">Обсудить</a>
+  </nav>
+</header>
+<main>
+<nav class="breadcrumbs container" aria-label="Хлебные крошки"><ol><li><a href="/">Главная</a></li><li><a href="/works/">Проекты</a></li><li aria-current="page">Чистэль</li></ol></nav>
+<section class="case-hero">
+  <div class="container">
+    <div class="case-hero-grid">
+      <div class="reveal">
+        <div class="case-meta"><span class="case-tag">Кейс № 03</span><span>Март 2026</span><span>·</span><span>Tilda · Локальный SEO</span></div>
+        <h1 class="case-title">Химчистка <em>Чистэль</em> — сайт для<span style="display:block;">выездной химчистки</span><span style="display:block;color:var(--accent);">мебели в Москве</span></h1>
+        <p class="case-lead">Разработал сайт на Tilda для выездной химчистки мебели и матрасов. Локальный SEO под Москву и 60+ городов области, услуги с ценами, отзывы из Яндекс Карт с рейтингом 4.9. За 9 дней.</p>
+        <div class="case-links"><a href="https://chistelpro.ru/" target="_blank" rel="noopener" class="btn-mega"><span>Открыть сайт</span><span class="arrow">↗</span></a><a href="#process" class="btn-ghost">Как создавался</a></div>
+      </div>
+      <div class="case-image reveal reveal-delay-1">
+        <span class="case-image-badge">LIVE</span>
+        <img class="case-image-img" src="/images/chistel.jpg" alt="Химчистка мебели">
+        <div class="case-image-caption"><span>chistelpro.ru</span><span style="display:flex;align-items:center;gap:8px;"><span class="dot-live"></span>Онлайн с марта 2026</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="passport">
+  <div class="container">
+    <div class="section-head reveal"><div class="section-label">§ 01 — Паспорт проекта</div><h2 class="section-title">Факты о <em>проекте</em> в цифрах</h2></div>
+    <div class="passport-grid">
+      <div class="passport-item reveal"><span class="passport-item-label">Клиент</span><span class="passport-item-value">Чистэль</span><span class="passport-item-sub">Химчистка мебели, Зеленоград</span></div>
+      <div class="passport-item reveal reveal-delay-1"><span class="passport-item-label">Ниша</span><span class="passport-item-value">Услуги · Локальный</span><span class="passport-item-sub">Москва + 60 городов области</span></div>
+      <div class="passport-item reveal reveal-delay-2"><span class="passport-item-label">Стек</span><span class="passport-item-value">Tilda</span><span class="passport-item-sub">Zero Block, формы, SEO</span></div>
+      <div class="passport-item reveal reveal-delay-3"><span class="passport-item-label">Срок</span><span class="passport-item-value">9 дней</span><span class="passport-item-sub">От брифа до запуска онлайн</span></div>
+      <div class="passport-item reveal reveal-delay-4"><span class="passport-item-label">Услуг</span><span class="passport-item-value">3</span><span class="passport-item-sub">Мебель, матрасы, комплекс</span></div>
+      <div class="passport-item reveal reveal-delay-5"><span class="passport-item-label">Рейтинг</span><span class="passport-item-value">4.9 из 5</span><span class="passport-item-sub">34 отзыва в Яндекс Картах</span></div>
+    </div>
+  </div>
+</section>
+<section class="task">
+  <div class="container">
+    <div class="section-head reveal"><div class="section-label">§ 02 — Задача</div><h2 class="section-title">С чем пришёл <em>клиент</em></h2></div>
+    <div class="task-grid">
+      <div class="reveal">
+        <p class="task-quote">«Мы работаем с 2010 года, у нас рейтинг 4.9 в Яндекс Картах и больше 10 000 выполненных заказов. Но <em>клиенты приходят только по сарафанному радио</em> — в Яндексе нас не находят. Нужен сайт, который приведёт людей из поиска.»</p>
+        <p class="task-author">— Алексей Р., основатель Чистэль</p>
+      </div>
+      <div class="task-problems">
+        <div class="task-problem reveal"><span class="task-problem-num">01</span><div class="task-problem-text"><strong>Не видно в локальном поиске.</strong> Люди ищут «химчистка дивана Москва», «почистить матрас на дому» — но Чистэль не находилась в Яндексе.</div></div>
+        <div class="task-problem reveal reveal-delay-1"><span class="task-problem-num">02</span><div class="task-problem-text"><strong>Нет цен на сайте.</strong> Клиенты боялись звонить, не зная стоимость. Конкуренты указывали цены — и забирали тех, кто хотел сразу понять бюджет.</div></div>
+        <div class="task-problem reveal reveal-delay-2"><span class="task-problem-num">03</span><div class="task-problem-text"><strong>Отзывы не работают на сайт.</strong> 34 отзыва в Яндекс Картах с рейтингом 4.9 — но они не видны тем, кто ищет химчистку в поиске.</div></div>
+        <div class="task-problem reveal reveal-delay-3"><span class="task-problem-num">04</span><div class="task-problem-text"><strong>Нужно показать доверие.</strong> Химчистка — это чужие люди в доме, химия рядом с детьми и животными. Сайт должен был снять страхи.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="process" id="process">
+  <div class="container">
+    <div class="section-head reveal"><div class="section-label">§ 03 — Процесс</div><h2 class="section-title">Как создавался сайт — <em>поэтапно</em></h2><p class="section-subtitle">9 дней от брифа до запуска. Акцент на локальный SEO и доверительный контент.</p></div>
+    <div class="process-list">
+      <div class="process-step reveal"><div class="process-step-num">01</div><div class="process-step-body"><h3 class="process-step-title">Бриф и анализ ниши</h3><p class="process-step-desc">Созвон с Алексеем, разбор услуг. Изучил конкурентов в Москве — какие цены, преимущества, страхи закрывают. Определил ключевые запросы для SEO.</p><div class="process-step-tags"><span>Бриф</span><span>SEO-ключи</span></div></div><div class="process-step-day"><span class="process-step-day-label">День проекта</span><span class="process-step-day-value">01 / 09</span><div class="process-step-day-bar"><div class="process-step-day-bar-fill" style="width:11%"></div></div></div></div>
+      <div class="process-step reveal"><div class="process-step-num">02</div><div class="process-step-body"><h3 class="process-step-title">Прототип и структура</h3><p class="process-step-desc">Структура: услуги с ценами, 4 шага работы, отзывы из Яндекс Карт, FAQ, контакты. Согласовал с Алексеем.</p><div class="process-step-tags"><span>Прототип</span><span>UX-карта</span></div></div><div class="process-step-day"><span class="process-step-day-label">День проекта</span><span class="process-step-day-value">02 / 09</span><div class="process-step-day-bar"><div class="process-step-day-bar-fill" style="width:22%"></div></div></div></div>
+      <div class="process-step reveal"><div class="process-step-num">03</div><div class="process-step-body"><h3 class="process-step-title">Дизайн в Zero Block</h3><p class="process-step-desc">Стилистика «чистота и свежесть»: светлый фон, мягкие акценты, крупные фото до/после. Утверждён с одной итерацией.</p><div class="process-step-tags"><span>Zero Block</span><span>Фото до/после</span></div></div><div class="process-step-day"><span class="process-step-day-label">День проекта</span><span class="process-step-day-value">03–04 / 09</span><div class="process-step-day-bar"><div class="process-step-day-bar-fill" style="width:44%"></div></div></div></div>
+      <div class="process-step reveal"><div class="process-step-num">04</div><div class="process-step-body"><h3 class="process-step-title">Сборка в Tilda</h3><p class="process-step-desc">Лендинг с 3 услугами и ценами, блок 4 шагов, карусель отзывов, FAQ, форма заявки с отправкой в Telegram. Настроил локальный SEO и микроразметку LocalBusiness.</p><div class="process-step-tags"><span>Tilda</span><span>Формы</span><span>SEO</span></div></div><div class="process-step-day"><span class="process-step-day-label">День проекта</span><span class="process-step-day-value">05–06 / 09</span><div class="process-step-day-bar"><div class="process-step-day-bar-fill" style="width:66%"></div></div></div></div>
+      <div class="process-step reveal"><div class="process-step-num">05</div><div class="process-step-body"><h3 class="process-step-title">Контент и отзывы</h3><p class="process-step-desc">Тексты для услуг. Собрал реальные отзывы из Яндекс Карт с именами и датами. Обработал фото работ. Собрал FAQ со снятием страхов.</p><div class="process-step-tags"><span>Копирайтинг</span><span>Отзывы</span></div></div><div class="process-step-day"><span class="process-step-day-label">День проекта</span><span class="process-step-day-value">07–08 / 09</span><div class="process-step-day-bar"><div class="process-step-day-bar-fill" style="width:88%"></div></div></div></div>
+      <div class="process-step reveal"><div class="process-step-num">06</div><div class="process-step-body"><h3 class="process-step-title">Тестирование и запуск</h3><p class="process-step-desc">Проверка на 5 устройствах, формы, локальный SEO. Настроил домен, SSL, Метрику с целями. Передал доступы, обучил.</p><div class="process-step-tags"><span>QA</span><span>LocalBusiness</span></div></div><div class="process-step-day"><span class="process-step-day-label">День проекта</span><span class="process-step-day-value">09 / 09</span><div class="process-step-day-bar"><div class="process-step-day-bar-fill" style="width:100%"></div></div></div></div>
+    </div>
+    <div class="process-total reveal"><p class="process-total-text"><strong>9 дней</strong>От брифа до работающего сайта с локальным SEO, ценами и отзывами из Яндекс Карт.</p><a href="/#calculator" class="btn-mega"><span>Посчитать свой проект</span><span class="arrow">→</span></a></div>
+  </div>
+</section>
+<section>
+  <div class="container">
+    <div class="section-head reveal"><div class="section-label">§ 04 — Решения</div><h2 class="section-title">Что применил <em>в разработке</em></h2></div>
+    <div class="solutions-grid">
+      <article class="solution-card reveal"><span class="solution-num">01</span><div class="solution-icon">📍</div><h3 class="solution-title">Локальный SEO <em>под Москву и область</em></h3><p class="solution-desc">Мета-теги и контент под запросы «химчистка дивана Москва», «почистить матрас Зеленоград». Микроразметка LocalBusiness для Яндекс Карт. Охват 60+ городов.</p><div class="solution-tech">SEO · LocalBusiness · 60+ городов</div></article>
+      <article class="solution-card reveal reveal-delay-1"><span class="solution-num">02</span><div class="solution-icon">💰</div><h3 class="solution-title">Услуги <em>с ценами сразу</em></h3><p class="solution-desc">3 карточки с ценами: мебель от 4000 ₽, матрасы от 3000 ₽, комплекс от 6000 ₽ со скидкой 15%. Клиент видит стоимость до звонка.</p><div class="solution-tech">Zero Block · Цены</div></article>
+      <article class="solution-card reveal reveal-delay-2"><span class="solution-num">03</span><div class="solution-icon">⭐</div><h3 class="solution-title">Отзывы из <em>Яндекс Карт</em></h3><p class="solution-desc">Блок с реальными отзывами: рейтинг 4.9, 34 отзыва. Карточки с именами, датами, текстом. Бейдж «Отзыв из Яндекс Карт».</p><div class="solution-tech">Zero Block · Яндекс Карты</div></article>
+      <article class="solution-card reveal"><span class="solution-num">04</span><div class="solution-icon">✓</div><h3 class="solution-title">Блок доверия <em>и безопасности</em></h3><p class="solution-desc">6 преимуществ: экологичные средства, сотрудники граждане РФ с опытом от 5 лет, оплата по факту, материальная ответственность, работаем без выходных, скидка при первой заявке.</p><div class="solution-tech">Zero Block · Доверие</div></article>
+      <article class="solution-card reveal reveal-delay-1"><span class="solution-num">05</span><div class="solution-icon">◈</div><h3 class="solution-title">4 шага работы <em>без звонков</em></h3><p class="solution-desc">Оставляете заявку → специалист приезжает с договором → профессиональная чистка → приёмка работы. Клиент понимает процесс до звонка.</p><div class="solution-tech">Zero Block · 4 шага</div></article>
+      <article class="solution-card reveal reveal-delay-2"><span class="solution-num">06</span><div class="solution-icon">◊</div><h3 class="solution-title">FAQ со <em>снятием страхов</em></h3><p class="solution-desc">6 вопросов: не нужно выносить мебель, сохнет 2–6 часов, без резкого запаха, выезжают в 60+ городов, 100% гарантия качества.</p><div class="solution-tech">Zero Block · FAQ</div></article>
+    </div>
+  </div>
+</section>
+<section class="client-services">
+  <div class="container">
+    <div class="section-head reveal"><div class="section-label">§ 05 — Услуги клиента</div><h2 class="section-title">Что предлагает <em>Чистэль</em> на сайте</h2><p class="section-subtitle">Три услуги с конкретными ценами — главное, что нужно клиенту перед заявкой.</p></div>
+    <div class="client-services-grid">
+      <article class="client-service-card reveal"><div class="client-service-icon">🛋</div><h3 class="client-service-title">Мебель на дому</h3><p class="client-service-desc">Прямые и угловые диваны, кожаные и тканевые кресла, пуфы, модульные системы. Чистка без вывоза, прямо в квартире или офисе.</p><div class="client-service-price">от 4 000 ₽<small> за диван</small></div></article>
+      <article class="client-service-card reveal reveal-delay-1"><div class="client-service-icon">🛏</div><h3 class="client-service-title">Чистка матрасов</h3><p class="client-service-desc">Чистка матраса прямо в спальне — не нужно переворачивать, выносить или сушить на балконе. Удаляем пятна, аллергены, пылевых клещей.</p><div class="client-service-price">от 3 000 ₽<small> за матрас</small></div></article>
+      <article class="client-service-card reveal reveal-delay-2"><span class="client-service-badge">Скидка 15%</span><div class="client-service-icon">✨</div><h3 class="client-service-title">Комплексная химчистка</h3><p class="client-service-desc">Полный уход за пространством: диван + матрас + кресла за один выезд. Максимальная свежесть, гигиена и экономия.</p><div class="client-service-price">от 6 000 ₽<small> комплекс</small></div></article>
+    </div>
+  </div>
+</section>
+<section class="yandex-reviews">
+  <div class="container">
+    <div class="section-head reveal"><div class="section-label">§ 06 — Отзывы из Яндекс Карт</div><h2 class="section-title">Что говорят <em>клиенты Чистэль</em></h2></div>
+    <div class="yandex-header reveal">
+      <div class="yandex-rating">
+        <span class="yandex-rating-num">4.9</span>
+        <div class="yandex-rating-meta"><span class="yandex-rating-stars">★★★★★</span><span class="yandex-rating-count">34 отзыва · 41 оценка</span></div>
+      </div>
+      <span class="yandex-badge-top">Яндекс Карты · Москва и область</span>
+    </div>
+    <div class="yandex-grid">
+      <article class="yandex-card reveal">
+        <div class="yandex-card-head"><div class="yandex-author"><div class="yandex-avatar">ГР</div><div><div class="yandex-name">Галина Расторгуева</div><div class="yandex-date">17 июля</div></div></div><span class="yandex-stars">★★★★★</span></div>
+        <p class="yandex-text">Почистили диван старый, ещё икеевских времён. Новым он не стал, конечно, но разница очевидна. Специалист вежлив, всё чётко по договорённости. Цена приемлемая. Остались довольны.</p>
+        <span class="yandex-badge">Яндекс Карты</span>
+      </article>
+      <article class="yandex-card reveal reveal-delay-1">
+        <div class="yandex-card-head"><div class="yandex-author"><div class="yandex-avatar">ОЦ</div><div><div class="yandex-name">Ольга Цеденова</div><div class="yandex-date">13 февраля 2024</div></div></div><span class="yandex-stars">★★★★★</span></div>
+        <p class="yandex-text">Очень благодарна Чистэль за чистку моего дивана. У меня маленькие детки и кошка, работы было много. Обращалась ни в одну компанию, но цены были огромные, а гарантии никто не давал. Нашла Чистэль — ребята вежливые, быстро договорились. Диван как новый!</p>
+        <span class="yandex-badge">Яндекс Карты</span>
+      </article>
+      <article class="yandex-card reveal reveal-delay-2">
+        <div class="yandex-card-head"><div class="yandex-author"><div class="yandex-avatar">НШ</div><div><div class="yandex-name">Надежда Штейнбах</div><div class="yandex-date">13 февраля 2024</div></div></div><span class="yandex-stars">★★★★★</span></div>
+        <p class="yandex-text">Спасибо большое за работу! Заказала чистку дивана из-за загрязнений от кошки и ребёнка. Специалист приехал вовремя. Привели диван в презентабельный вид. Большое спасибо за профессионализм и внимание к деталям!</p>
+        <span class="yandex-badge">Яндекс Карты</span>
+      </article>
+    </div>
+  </div>
+</section>
+<section>
+  <div class="container">
+    <div class="section-head reveal"><div class="section-label">§ 07 — Результат</div><h2 class="section-title">Что получил <em>клиент</em> после запуска</h2></div>
+    <div class="result-grid">
+      <div class="result-item reveal"><div class="result-num">60+</div><div class="result-label">Городов области</div><div class="result-desc">Локальный SEO охватывает всю Москву и область: Химки, Люберцы, Одинцово, Подольск.</div></div>
+      <div class="result-item reveal reveal-delay-1"><div class="result-num">4.9</div><div class="result-label">Рейтинг на сайте</div><div class="result-desc">34 отзыва из Яндекс Карт с именами и датами. Социальное доказательство работает на конверсию.</div></div>
+      <div class="result-item reveal reveal-delay-2"><div class="result-num">9 дней</div><div class="result-label">Срок разработки</div><div class="result-desc">На Tilda быстрее, чем на чистом коде — при том же уровне локального SEO.</div></div>
+      <div class="result-item reveal reveal-delay-3"><div class="result-num">2 мес</div><div class="result-label">До первых заявок</div><div class="result-desc">Через 2 месяца пошли первые заявки из Яндекса. Сайт окупился за первый месяц работы.</div></div>
+    </div>
+  </div>
+</section>
+<section class="review-block">
+  <div class="container">
+    <div class="section-head reveal"><div class="section-label">§ 08 — Отзыв клиента</div><h2 class="section-title">Что говорит <em>Алексей</em></h2></div>
+    <div class="review-wrap reveal">
+      <div class="review-avatar-wrap"><div class="review-avatar">АР</div><div class="review-name">Алексей Р.</div><div class="review-role">Основатель · Чистэль</div></div>
+      <p class="review-quote">Андрей сделал сайт за 9 дней. Главное — блок с отзывами из Яндекс Карт. Раньше мы собирали отзывы, но они не работали на привлечение новых клиентов. Теперь человек видит рейтинг 4.9 и 34 отзыва ещё до звонка — и доверие сразу выше. За первые два месяца после запуска пошли первые заявки из Яндекса — до сайта нас в поиске просто не было. Отдельно спасибо за блок цен: клиенты перестали бояться звонить, потому что сразу видят стоимость.</p>
+    </div>
+  </div>
+</section>
+<section class="other-cases">
+  <div class="container">
+    <div class="section-head reveal"><div class="section-label">§ 09 — Другие проекты</div><h2 class="section-title">Смотрите также <em>кейсы</em></h2></div>
+    <div class="reveal">
+      <div class="cases-track" id="casesTrack">
+        <a href="/works/saltybird" class="case-slide"><div class="case-slide-img" style="background-image:url('/images/saltybird.jpg');"></div><div class="case-slide-content"><div class="case-slide-top"><span class="case-slide-badge">Кейс</span><span class="case-slide-num">01 / 05</span></div><div class="case-slide-bottom"><span class="case-slide-niche">B2B · Опт · Кожа</span><h3 class="case-slide-title"><em>SaltyBird</em> — производство кожаных изделий</h3><div class="case-slide-footer"><span>Чистый код · 7 дней</span><span class="arrow-go">Читать кейс</span></div></div></div></a>
+        <a href="/works/osveschenie" class="case-slide"><div class="case-slide-img" style="background-image:url('/images/osveschenie.jpg');"></div><div class="case-slide-content"><div class="case-slide-top"><span class="case-slide-badge">Кейс</span><span class="case-slide-num">02 / 05</span></div><div class="case-slide-bottom"><span class="case-slide-niche">Производство · Опт</span><h3 class="case-slide-title">Архитектурное <em>освещение</em></h3><div class="case-slide-footer"><span>Tilda · 10 дней</span><span class="arrow-go">Читать кейс</span></div></div></div></a>
+        <a href="/works/chistel" class="case-slide current"><div class="case-slide-img" style="background-image:url('/images/chistel.jpg');"></div><div class="case-slide-content"><div class="case-slide-top"><span class="case-slide-badge">Смотрите сейчас</span><span class="case-slide-num">03 / 05</span></div><div class="case-slide-bottom"><span class="case-slide-niche">Услуги · Локальный</span><h3 class="case-slide-title">Химчистка <em>Чистэль</em></h3><div class="case-slide-footer"><span>Tilda · 9 дней</span><span class="arrow-go">Вы здесь</span></div></div></div></a>
+        <a href="/works/russkonserv" class="case-slide"><div class="case-slide-img" style="background-image:url('/images/russkonserv.jpg');"></div><div class="case-slide-content"><div class="case-slide-top"><span class="case-slide-badge">Кейс</span><span class="case-slide-num">04 / 05</span></div><div class="case-slide-bottom"><span class="case-slide-niche">B2B · Бренд</span><h3 class="case-slide-title"><em>Русские консервы</em></h3><div class="case-slide-footer"><span>Tilda · 8 дней</span><span class="arrow-go">Читать кейс</span></div></div></div></a>
+        <a href="/works/kamchatka" class="case-slide"><div class="case-slide-img" style="background-image:url('/images/kamchatka.jpg');"></div><div class="case-slide-content"><div class="case-slide-top"><span class="case-slide-badge">Кейс</span><span class="case-slide-num">05 / 05</span></div><div class="case-slide-bottom"><span class="case-slide-niche">Туризм · Продажа туров</span><h3 class="case-slide-title">Туры на <em>Камчатку</em></h3><div class="case-slide-footer"><span>Tilda · 12 дней</span><span class="arrow-go">Читать кейс</span></div></div></div></a>
+      </div>
+      <div class="cases-nav"><div class="cases-arrows"><button class="cases-arrow" id="casesPrev" aria-label="Предыдущий кейс">←</button><button class="cases-arrow" id="casesNext" aria-label="Следующий кейс">→</button></div><div class="cases-counter"><span class="cases-counter-current" id="casesCurrent">03</span><span>из</span><span>05</span></div></div>
+    </div>
+  </div>
+</section>
+<section class="case-cta">
+  <div class="container">
+    <div class="case-cta-wrap reveal">
+      <h2 class="case-cta-title">Нужен сайт <em>для ваших услуг</em>?</h2>
+      <p class="case-cta-desc">Расскажите о своей задаче — подберу формат, стек и покажу похожие кейсы. Отвечу в течение 2 часов.</p>
+      <div class="case-cta-buttons"><a href="/#calculator" class="btn-mega"><span>Посчитать проект</span><span class="arrow">→</span></a><a href="/#contact" class="btn-ghost">Связаться</a></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col"><a href="/" class="logo"><span class="logo-mark"></span><span class="logo-text"><span class="logo-name">Andy.craft</span><span class="logo-sub">gositepro.ru</span></span></a><p class="footer-brand-text">Индивидуальный веб-разработчик. Создаю сайты, которые работают на бизнес.</p></div>
+      <div class="footer-col"><h4>Кейсы</h4><ul><li><a href="/works/saltybird">SaltyBird · кожа</a></li><li><a href="/works/osveschenie">Освещение</a></li><li><a href="/works/chistel">Чистэль</a></li><li><a href="/works/russkonserv">Русские консервы</a></li><li><a href="/works/kamchatka">Живая Камчатка</a></li></ul></div>
+      <div class="footer-col"><h4>Связь</h4><ul><li><a href="https://t.me/Andrey101090" target="_blank" rel="noopener">Telegram · @Andrey101090</a></li><li><a href="https://wa.me/79773087655" target="_blank" rel="noopener">WhatsApp · +7 977 308-76-55</a></li><li><a href="tel:+79773087655">+7 977 308-76-55</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span class="footer-copy">© 2026 gositepro.ru · Андрей · Andy.craft</span><span class="footer-credits">Сделано с <em>вниманием</em> к деталям</span></div>
+  </div>
+</footer>
+<script>
+const noise=document.getElementById('noise'),nctx=noise.getContext('2d');
+function resizeN(){noise.width=window.innerWidth;noise.height=window.innerHeight;}resizeN();window.addEventListener('resize',resizeN);
+function drawN(){const w=noise.width,h=noise.height,img=nctx.createImageData(w,h),d=img.data;for(let i=0;i<d.length;i+=4){const v=Math.random()*255;d[i]=d[i+1]=d[i+2]=v;d[i+3]=255;}nctx.putImageData(img,0,0);}
+let nt=0;(function loop(){nt++;if(nt%3===0)drawN();requestAnimationFrame(loop);})();drawN();
+const io=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:0.1});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const track=document.getElementById('casesTrack'),prevBtn=document.getElementById('casesPrev'),nextBtn=document.getElementById('casesNext'),counterEl=document.getElementById('casesCurrent');
+const slides=track.querySelectorAll('.case-slide');
+function updateCounter(){const slideW=slides[0].offsetWidth+20;const idx=Math.round(track.scrollLeft/slideW)+1;counterEl.textContent=String(idx).padStart(2,'0');prevBtn.disabled=track.scrollLeft<=5;nextBtn.disabled=track.scrollLeft>=track.scrollWidth-track.clientWidth-5;}
+prevBtn.addEventListener('click',()=>{track.scrollBy({left:-(slides[0].offsetWidth+20),behavior:'smooth'});});
+nextBtn.addEventListener('click',()=>{track.scrollBy({left:slides[0].offsetWidth+20,behavior:'smooth'});});
+track.addEventListener('scroll',updateCounter);window.addEventListener('resize',updateCounter);updateCounter();
+track.addEventListener('wheel',e=>{if(Math.abs(e.deltaY)>Math.abs(e.deltaX)){const maxS=track.scrollWidth-track.clientWidth;const atStart=track.scrollLeft<=0&&e.deltaY<0;const atEnd=track.scrollLeft>=maxS-1&&e.deltaY>0;if(!atStart&&!atEnd){e.preventDefault();track.scrollLeft+=e.deltaY;}}},{passive:false});
+let isDown=false,startX,sl;
+track.addEventListener('mousedown',e=>{isDown=true;track.style.cursor='grabbing';startX=e.pageX-track.offsetLeft;sl=track.scrollLeft;});
+track.addEventListener('mouseleave',()=>{isDown=false;track.style.cursor='';});
+track.addEventListener('mouseup',()=>{isDown=false;track.style.cursor='';});
+track.addEventListener('mousemove',e=>{if(!isDown)return;e.preventDefault();const x=e.pageX-track.offsetLeft;track.scrollLeft=sl-(x-startX);});
+</script>
+</body>
+</html>

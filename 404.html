@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0A0A0A">
+<title>Страница не найдена | Andy.craft</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/svg+xml" href='data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><circle cx="16" cy="16" r="15" fill="none" stroke="%23D4FF47" stroke-width="1.5"/><text x="16" y="21" font-family="Arial" font-size="18" font-weight="900" fill="%23D4FF47" text-anchor="middle">A</text></svg>'>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=JetBrains+Mono:wght@300;400;500&family=Archivo+Black&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0A0A0A;--bg-2:#111;--line:#222;--line-2:#2F2F2F;--text:#F5F1E8;--text-2:#B5AFA3;--muted:#6B6660;--accent:#D4FF47;--serif:'Fraunces',Georgia,serif;--sans:'Space Grotesk',system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace;--display:'Archivo Black',sans-serif;}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:var(--sans);color:var(--text);background:var(--bg);line-height:1.5;font-weight:400;min-height:100vh;display:flex;flex-direction:column;overflow-x:hidden;}
+.noise{position:fixed;inset:0;pointer-events:none;z-index:100;opacity:0.035;mix-blend-mode:overlay;}
+.site-header{padding:20px 40px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);}
+@media(max-width:760px){.site-header{padding:14px 20px;}}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit;}
+.logo-mark{width:36px;height:36px;position:relative;}
+.logo-mark::before{content:'';position:absolute;inset:0;border:1.5px solid var(--accent);border-radius:50%;animation:spin 20s linear infinite;}
+@keyframes spin{to{transform:rotate(360deg);}}
+.logo-mark::after{content:'A';position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:1rem;color:var(--accent);}
+.logo-text{display:flex;flex-direction:column;line-height:1;}
+.logo-name{font-family:var(--display);font-size:0.9375rem;letter-spacing:-0.01em;}
+.logo-sub{font-family:var(--mono);font-size:0.5625rem;color:var(--muted);margin-top:3px;letter-spacing:0.2em;text-transform:uppercase;}
+.error-page{flex:1;display:flex;align-items:center;justify-content:center;padding:60px 40px;position:relative;overflow:hidden;}
+.error-content{max-width:720px;text-align:center;position:relative;z-index:1;}
+.error-code{font-family:var(--display);font-size:clamp(6rem,20vw,14rem);line-height:1;color:var(--accent);letter-spacing:-0.04em;position:relative;display:inline-block;}
+.error-code::before{content:'404';position:absolute;inset:0;color:transparent;-webkit-text-stroke:1px var(--line-2);transform:translate(8px,8px);z-index:-1;}
+.error-title{font-family:var(--serif);font-weight:400;font-size:clamp(1.5rem,4vw,2.5rem);line-height:1.1;letter-spacing:-0.02em;text-transform:none;margin:24px 0 16px;}
+.error-title em{color:var(--accent);font-style:italic;}
+.error-desc{font-family:var(--serif);font-style:italic;font-weight:300;font-size:1.125rem;color:var(--text-2);line-height:1.55;margin-bottom:40px;}
+.error-links{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;}
+.btn-mega{display:inline-flex;align-items:center;gap:12px;padding:17px 26px;background:var(--accent);color:var(--bg);font-family:var(--display);font-size:0.8125rem;letter-spacing:0.02em;text-transform:uppercase;border-radius:100px;transition:transform .3s,background .2s;text-decoration:none;position:relative;overflow:hidden;}
+.btn-mega::before{content:'';position:absolute;inset:0;background:#FF4F9A;transform:translateY(100%);transition:transform .4s;z-index:0;}
+.btn-mega:hover::before{transform:translateY(0);}
+.btn-mega span{position:relative;z-index:1;}
+.btn-mega .arrow{position:relative;z-index:1;transition:transform .3s;}
+.btn-mega:hover{transform:scale(1.03);}
+.btn-mega:hover .arrow{transform:translateX(6px);}
+.btn-ghost{padding:17px 24px;border:1px solid var(--line-2);color:var(--text);font-family:var(--mono);font-size:0.75rem;letter-spacing:0.1em;text-transform:uppercase;border-radius:100px;transition:border-color .2s,background .2s;text-decoration:none;}
+.btn-ghost:hover{border-color:var(--accent);background:var(--bg-2);}
+.error-hint{margin-top:40px;padding-top:32px;border-top:1px solid var(--line);}
+.error-hint-title{font-family:var(--mono);font-size:0.6875rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.15em;margin-bottom:16px;}
+.error-hint-links{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;}
+.error-hint-links a{font-size:0.875rem;color:var(--text-2);text-decoration:none;transition:color .2s;}
+.error-hint-links a:hover{color:var(--accent);}
+.site-footer{padding:24px 40px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;}
+.footer-copy{font-family:var(--mono);font-size:0.6875rem;color:var(--muted);letter-spacing:0.08em;text-transform:uppercase;}
+.footer-credits{font-family:var(--serif);font-style:italic;font-weight:300;font-size:0.875rem;color:var(--text-2);}
+.footer-credits em{color:var(--accent);}
+</style>
+</head>
+<body>
+<canvas class="noise" id="noise"></canvas>
+<header class="site-header">
+  <a href="/" class="logo"><span class="logo-mark"></span><span class="logo-text"><span class="logo-name">Andy.craft</span><span class="logo-sub">gositepro.ru</span></span></a>
+</header>
+<main class="error-page">
+  <div class="error-content">
+    <div class="error-code">404</div>
+    <h1 class="error-title">Похоже, эта страница <em>не была создана</em></h1>
+    <p class="error-desc">Я создаю сайты, которые работают — а эта страница, кажется, потерялась. Возможно, вы перешли по старой ссылке или допустили опечатку в адресе.</p>
+    <div class="error-links">
+      <a href="/" class="btn-mega"><span>На главную</span><span class="arrow">→</span></a>
+      <a href="/works/" class="btn-ghost">Портфолио</a>
+      <a href="/services" class="btn-ghost">Услуги</a>
+    </div>
+    <div class="error-hint">
+      <div class="error-hint-title">Популярные разделы</div>
+      <div class="error-hint-links">
+        <a href="/process">Процесс работы</a>
+        <a href="/works/saltybird">Кейс SaltyBird</a>
+        <a href="/works/kamchatka">Кейс Камчатка</a>
+      </div>
+    </div>
+  </div>
+</main>
+<footer class="site-footer">
+  <span class="footer-copy">© 2026 gositepro.ru · Андрей · Andy.craft</span>
+  <span class="footer-credits">Сделано с <em>вниманием</em> к деталям</span>
+</footer>
+<script>
+const noise=document.getElementById('noise'),nctx=noise.getContext('2d');
+function resizeN(){noise.width=window.innerWidth;noise.height=window.innerHeight;}resizeN();window.addEventListener('resize',resizeN);
+function drawN(){const w=noise.width,h=noise.height,img=nctx.createImageData(w,h),d=img.data;for(let i=0;i<d.length;i+=4){const v=Math.random()*255;d[i]=d[i+1]=d[i+2]=v;d[i+3]=255;}nctx.putImageData(img,0,0);}
+let nt=0;(function loop(){nt++;if(nt%3===0)drawN();requestAnimationFrame(loop);})();drawN();
+</script>
+</body>
+</html>

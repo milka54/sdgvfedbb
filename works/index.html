@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0A0A0A">
+<title>Портфолио — все проекты | Andy.craft</title>
+<meta name="description" content="Каталог всех проектов Andy.craft. Сайты на Tilda и чистом коде: производство, услуги, туризм, B2B. Фильтры по нише и стеку.">
+<meta name="author" content="Andy.craft · Андрей">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://gositepro.ru/works/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Andy.craft">
+<meta property="og:title" content="Портфолио — все проекты">
+<meta property="og:description" content="Каталог проектов с фильтрами по нише и стеку.">
+<meta property="og:url" content="https://gositepro.ru/works/">
+<meta property="og:image" content="https://gositepro.ru/images/hero-bg.jpg">
+<link rel="icon" type="image/svg+xml" href='data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><circle cx="16" cy="16" r="15" fill="none" stroke="%23D4FF47" stroke-width="1.5"/><text x="16" y="21" font-family="Arial" font-size="18" font-weight="900" fill="%23D4FF47" text-anchor="middle">A</text></svg>'>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=JetBrains+Mono:wght@300;400;500&family=Archivo+Black&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Портфолио Andy.craft","url":"https://gositepro.ru/works/","description":"Каталог всех проектов веб-разработчика"}</script>
+<style>
+:root{--bg:#0A0A0A;--bg-2:#111;--bg-3:#181818;--line:#222;--line-2:#2F2F2F;--text:#F5F1E8;--text-2:#B5AFA3;--muted:#6B6660;--accent:#D4FF47;--hot:#FF4F9A;--serif:'Fraunces',Georgia,serif;--sans:'Space Grotesk',system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace;--display:'Archivo Black',sans-serif;}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:var(--sans);color:var(--text);background:var(--bg);line-height:1.5;font-weight:400;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+img,svg{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit;}
+h1,h2,h3{font-family:var(--sans);font-weight:700;letter-spacing:-0.02em;line-height:1.05;}
+em{font-family:var(--serif);font-style:italic;font-weight:300;text-transform:none;letter-spacing:-0.01em;color:var(--accent);}
+p{margin:0 0 1rem;}
+.container{max-width:1320px;margin:0 auto;padding:0 40px;}
+@media(max-width:760px){.container{padding:0 20px;}}
+.noise{position:fixed;inset:0;pointer-events:none;z-index:100;opacity:0.035;mix-blend-mode:overlay;}
+.site-header{position:fixed;inset:0 0 auto 0;z-index:50;padding:20px 40px;display:flex;align-items:center;justify-content:space-between;backdrop-filter:blur(14px);background:rgba(10,10,10,0.6);border-bottom:1px solid var(--line);}
+@media(max-width:760px){.site-header{padding:14px 20px;}}
+.logo{display:flex;align-items:center;gap:12px;}
+.logo-mark{width:36px;height:36px;position:relative;}
+.logo-mark::before{content:'';position:absolute;inset:0;border:1.5px solid var(--accent);border-radius:50%;animation:spin 20s linear infinite;}
+@keyframes spin{to{transform:rotate(360deg);}}
+.logo-mark::after{content:'A';position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:1rem;color:var(--accent);}
+.logo-text{display:flex;flex-direction:column;line-height:1;}
+.logo-name{font-family:var(--display);font-size:0.9375rem;letter-spacing:-0.01em;}
+.logo-sub{font-family:var(--mono);font-size:0.5625rem;color:var(--muted);margin-top:3px;letter-spacing:0.2em;text-transform:uppercase;}
+.nav{display:flex;align-items:center;gap:28px;}
+.nav-list{display:flex;gap:28px;list-style:none;}
+.nav-list a{font-size:0.875rem;font-weight:500;color:var(--text-2);transition:color .2s;}
+.nav-list a:hover{color:var(--text);}
+.nav-cta{padding:11px 20px;background:var(--accent);color:var(--bg);font-family:var(--mono);font-size:0.6875rem;font-weight:500;letter-spacing:0.15em;text-transform:uppercase;border-radius:100px;transition:transform .2s,background .2s;}
+.nav-cta:hover{background:var(--text);transform:scale(1.05);}
+@media(max-width:920px){.nav-list{display:none;}}
+.breadcrumbs{padding:110px 0 0;font-family:var(--mono);font-size:0.6875rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);}
+.breadcrumbs ol{list-style:none;display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+.breadcrumbs a{color:var(--text-2);transition:color .2s;}
+.breadcrumbs a:hover{color:var(--accent);}
+.breadcrumbs li{display:flex;align-items:center;gap:10px;}
+.breadcrumbs li:not(:last-child)::after{content:'→';color:var(--line-2);}
+.breadcrumbs li[aria-current]{color:var(--accent);}
+.works-hero{padding:60px 0 40px;}
+.works-hero h1{font-family:var(--display);font-size:clamp(2rem,5vw,3.5rem);line-height:0.95;letter-spacing:-0.03em;text-transform:uppercase;margin-bottom:24px;}
+.works-hero h1 em{font-family:var(--serif);font-style:italic;font-weight:300;text-transform:none;color:var(--accent);font-size:0.9em;}
+.works-hero-desc{font-family:var(--serif);font-weight:300;font-size:1.125rem;line-height:1.55;color:var(--text-2);max-width:640px;}
+.filters{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:40px;padding:20px 0;border-bottom:1px solid var(--line);}
+.filter-group{display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+.filter-label{font-family:var(--mono);font-size:0.6875rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.1em;}
+.filter-btn{padding:8px 16px;border:1px solid var(--line-2);border-radius:100px;font-family:var(--mono);font-size:0.75rem;letter-spacing:0.08em;text-transform:uppercase;color:var(--text-2);transition:all .25s;cursor:pointer;background:transparent;}
+.filter-btn:hover{border-color:var(--text-2);color:var(--text);}
+.filter-btn.active{border-color:var(--accent);background:var(--accent);color:var(--bg);font-weight:500;}
+.projects-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-bottom:40px;}
+@media(max-width:960px){.projects-grid{grid-template-columns:1fr 1fr;}}
+@media(max-width:640px){.projects-grid{grid-template-columns:1fr;}}
+.work-card{position:relative;border-radius:16px;overflow:hidden;background:var(--bg-2);border:1px solid var(--line);transition:transform .4s cubic-bezier(0.19,1,0.22,1),border-color .3s;display:flex;flex-direction:column;}
+.work-card:hover{transform:translateY(-6px);border-color:var(--accent);}
+.work-card-img{position:relative;aspect-ratio:16/10;overflow:hidden;}
+.work-card-img img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(0.19,1,0.22,1);}
+.work-card:hover .work-card-img img{transform:scale(1.06);}
+.work-card-img::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(10,10,10,0.7));}
+.work-card-num{position:absolute;top:14px;left:14px;padding:5px 10px;background:var(--accent);color:var(--bg);font-family:var(--mono);font-size:0.5625rem;font-weight:500;letter-spacing:0.15em;text-transform:uppercase;border-radius:100px;z-index:2;}
+.work-card-live{position:absolute;top:14px;right:14px;padding:5px 10px;background:rgba(10,10,10,0.6);backdrop-filter:blur(8px);font-family:var(--mono);font-size:0.5625rem;letter-spacing:0.15em;text-transform:uppercase;border-radius:100px;color:var(--text-2);border:1px solid var(--line-2);z-index:2;display:flex;align-items:center;gap:6px;}
+.work-card-live::before{content:'';width:5px;height:5px;border-radius:50%;background:var(--accent);animation:pulse 2s infinite;}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(212,255,71,0.7);}70%{box-shadow:0 0 0 8px rgba(212,255,71,0);}100%{box-shadow:0 0 0 0 rgba(212,255,71,0);}}
+.work-card-body{padding:24px;display:flex;flex-direction:column;gap:12px;flex-grow:1;}
+.work-card-tags{display:flex;gap:8px;flex-wrap:wrap;}
+.work-card-tags span{font-family:var(--mono);font-size:0.625rem;padding:3px 9px;border:1px solid var(--line-2);border-radius:100px;color:var(--text-2);letter-spacing:0.08em;text-transform:uppercase;}
+.work-card-title{font-family:var(--serif);font-weight:400;font-size:1.375rem;line-height:1.2;letter-spacing:-0.01em;text-transform:none;}
+.work-card-title em{color:var(--accent);}
+.work-card-desc{font-size:0.875rem;color:var(--text-2);line-height:1.5;flex-grow:1;}
+.work-card-meta{display:flex;justify-content:space-between;align-items:center;padding-top:14px;border-top:1px solid var(--line);font-family:var(--mono);font-size:0.6875rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.08em;}
+.work-card-meta .stack{color:var(--accent);}
+.work-card-link{display:flex;align-items:center;gap:8px;color:var(--accent);font-family:var(--mono);font-size:0.75rem;text-transform:uppercase;letter-spacing:0.1em;}
+.work-card-link::after{content:'→';transition:transform .3s;}
+.work-card:hover .work-card-link::after{transform:translateX(4px);}
+.nda-block{padding:32px;background:var(--bg-2);border:1px dashed var(--line-2);border-radius:16px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;margin-bottom:60px;}
+.nda-text{font-family:var(--serif);font-style:italic;font-weight:300;font-size:1.125rem;color:var(--text-2);max-width:640px;line-height:1.5;}
+.nda-text strong{color:var(--accent);font-style:normal;font-family:var(--sans);font-weight:500;}
+.btn-mega{display:inline-flex;align-items:center;gap:12px;padding:17px 26px;background:var(--accent);color:var(--bg);font-family:var(--display);font-size:0.8125rem;letter-spacing:0.02em;text-transform:uppercase;border-radius:100px;transition:transform .3s,background .2s;position:relative;overflow:hidden;}
+.btn-mega::before{content:'';position:absolute;inset:0;background:var(--hot);transform:translateY(100%);transition:transform .4s;z-index:0;}
+.btn-mega:hover::before{transform:translateY(0);}
+.btn-mega span{position:relative;z-index:1;}
+.btn-mega .arrow{position:relative;z-index:1;transition:transform .3s;}
+.btn-mega:hover{transform:scale(1.03);}
+.btn-mega:hover .arrow{transform:translateX(6px);}
+.works-cta{padding:80px 0;background:var(--bg-2);border-top:1px solid var(--line);}
+.works-cta-wrap{max-width:860px;margin:0 auto;text-align:center;}
+.works-cta-title{font-family:var(--display);font-size:clamp(2rem,5vw,3.5rem);line-height:0.95;letter-spacing:-0.03em;text-transform:uppercase;margin-bottom:20px;}
+.works-cta-title em{font-family:var(--serif);font-style:italic;font-weight:300;text-transform:none;color:var(--accent);}
+.works-cta-desc{font-family:var(--serif);font-style:italic;font-weight:300;font-size:1.125rem;color:var(--text-2);line-height:1.55;margin-bottom:32px;}
+.site-footer{background:var(--bg);padding:60px 0 32px;border-top:1px solid var(--line);}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px;margin-bottom:40px;}
+@media(max-width:760px){.footer-grid{grid-template-columns:1fr;gap:32px;}}
+.footer-col h4{font-family:var(--mono);font-size:0.625rem;font-weight:500;color:var(--muted);text-transform:uppercase;letter-spacing:0.15em;margin:0 0 16px;}
+.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:10px;}
+.footer-col a{font-size:0.875rem;color:var(--text-2);transition:color .2s;}
+.footer-col a:hover{color:var(--accent);}
+.footer-brand-text{font-size:0.875rem;color:var(--text-2);line-height:1.5;max-width:320px;margin-top:14px;}
+.footer-bottom{padding-top:24px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;}
+.footer-copy{font-family:var(--mono);font-size:0.6875rem;color:var(--muted);letter-spacing:0.08em;text-transform:uppercase;}
+.footer-credits{font-family:var(--serif);font-style:italic;font-weight:300;font-size:0.875rem;color:var(--text-2);}
+.footer-credits em{color:var(--accent);}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .9s cubic-bezier(0.19,1,0.22,1),transform .9s cubic-bezier(0.19,1,0.22,1);}
+.reveal.in{opacity:1;transform:none;}
+.reveal-delay-1{transition-delay:0.1s;}.reveal-delay-2{transition-delay:0.2s;}
+</style>
+</head>
+<body>
+<canvas class="noise" id="noise"></canvas>
+<header class="site-header">
+  <a href="/" class="logo"><span class="logo-mark"></span><span class="logo-text"><span class="logo-name">Andy.craft</span><span class="logo-sub">gositepro.ru</span></span></a>
+  <nav class="nav">
+    <ul class="nav-list">
+      <li><a href="/works/" style="color:var(--accent)">Проекты</a></li>
+      <li><a href="/services">Услуги</a></li>
+      <li><a href="/process">Процесс</a></li>
+    </ul>
+    <a href="/#contact" class="nav-cta">Обсудить</a>
+  </nav>
+</header>
+<main>
+<nav class="breadcrumbs container" aria-label="Хлебные крошки">
+  <ol><li><a href="/">Главная</a></li><li aria-current="page">Портфолио</li></ol>
+</nav>
+<section class="works-hero">
+  <div class="container">
+    <h1 class="reveal">Портфолио <em>проектов</em></h1>
+    <p class="works-hero-desc reveal reveal-delay-1">Все работы с детальным разбором: задача, процесс, технические решения, результат. Фильтруйте по нише и стеку — найдёте похожий на свой проект.</p>
+  </div>
+</section>
+<section style="padding-top:0;">
+  <div class="container">
+    <div class="filters reveal">
+      <div class="filter-group">
+        <span class="filter-label">Ниша:</span>
+        <button class="filter-btn active" data-filter="niche" data-value="all">Все</button>
+        <button class="filter-btn" data-filter="niche" data-value="b2b">B2B</button>
+        <button class="filter-btn" data-filter="niche" data-value="services">Услуги</button>
+        <button class="filter-btn" data-filter="niche" data-value="tourism">Туризм</button>
+      </div>
+      <div class="filter-group">
+        <span class="filter-label">Стек:</span>
+        <button class="filter-btn active" data-filter="stack" data-value="all">Все</button>
+        <button class="filter-btn" data-filter="stack" data-value="tilda">Tilda</button>
+        <button class="filter-btn" data-filter="stack" data-value="code">Чистый код</button>
+      </div>
+    </div>
+    <div class="projects-grid" id="projectsGrid">
+      <article class="work-card reveal" data-niche="b2b" data-stack="code">
+        <div class="work-card-img"><img src="/images/saltybird.jpg" alt="SaltyBird" loading="lazy"><span class="work-card-num">№ 01</span><span class="work-card-live">Online</span></div>
+        <div class="work-card-body">
+          <div class="work-card-tags"><span>B2B</span><span>Опт</span><span>Кожа</span></div>
+          <h3 class="work-card-title"><em>SaltyBird</em> — производство кожаных изделий оптом</h3>
+          <p class="work-card-desc">Сайт на чистом коде с калькулятором оптового заказа, конфигуратором тиснения логотипа, каталогом 12 изделий.</p>
+          <div class="work-card-meta"><span class="stack">Чистый код</span><span>7 дней</span></div>
+          <a href="/works/saltybird" class="work-card-link">Читать кейс</a>
+        </div>
+      </article>
+      <article class="work-card reveal reveal-delay-1" data-niche="b2b" data-stack="tilda">
+        <div class="work-card-img"><img src="/images/osveschenie.jpg" alt="Освещение" loading="lazy"><span class="work-card-num">№ 02</span><span class="work-card-live">Online</span></div>
+        <div class="work-card-body">
+          <div class="work-card-tags"><span>B2B</span><span>Опт</span><span>Освещение</span></div>
+          <h3 class="work-card-title">Архитектурное <em>освещение</em> — гипсовые светильники</h3>
+          <p class="work-card-desc">Сайт на Tilda с каталогом 7 категорий, программой лояльности для дизайнеров, логистикой по всей России.</p>
+          <div class="work-card-meta"><span class="stack">Tilda</span><span>10 дней</span></div>
+          <a href="/works/osveschenie" class="work-card-link">Читать кейс</a>
+        </div>
+      </article>
+      <article class="work-card reveal reveal-delay-2" data-niche="services" data-stack="tilda">
+        <div class="work-card-img"><img src="/images/chistel.jpg" alt="Чистэль" loading="lazy"><span class="work-card-num">№ 03</span><span class="work-card-live">Online</span></div>
+        <div class="work-card-body">
+          <div class="work-card-tags"><span>Услуги</span><span>Локальный</span><span>Химчистка</span></div>
+          <h3 class="work-card-title">Химчистка <em>Чистэль</em> — мебель и матрасы</h3>
+          <p class="work-card-desc">Сайт на Tilda с локальным SEO под Москву и 60+ городов, услугами с ценами, отзывами из Яндекс Карт с рейтингом 4.9.</p>
+          <div class="work-card-meta"><span class="stack">Tilda</span><span>9 дней</span></div>
+          <a href="/works/chistel" class="work-card-link">Читать кейс</a>
+        </div>
+      </article>
+      <article class="work-card reveal" data-niche="b2b" data-stack="tilda">
+        <div class="work-card-img"><img src="/images/russkonserv.jpg" alt="Русские консервы" loading="lazy"><span class="work-card-num">№ 04</span><span class="work-card-live">Online</span></div>
+        <div class="work-card-body">
+          <div class="work-card-tags"><span>B2B</span><span>Бренд</span><span>Консервы</span></div>
+          <h3 class="work-card-title"><em>Русские консервы</em> — рыбное производство</h3>
+          <p class="work-card-desc">Сайт на Tilda с каталогом продукции, сертификацией, «Честным ЗНАКом», процессом производства из 4 этапов.</p>
+          <div class="work-card-meta"><span class="stack">Tilda</span><span>8 дней</span></div>
+          <a href="/works/russkonserv" class="work-card-link">Читать кейс</a>
+        </div>
+      </article>
+      <article class="work-card reveal reveal-delay-1" data-niche="tourism" data-stack="tilda">
+        <div class="work-card-img"><img src="/images/kamchatka.jpg" alt="Камчатка" loading="lazy"><span class="work-card-num">№ 05</span><span class="work-card-live">Online</span></div>
+        <div class="work-card-body">
+          <div class="work-card-tags"><span>Туризм</span><span>Продажа туров</span></div>
+          <h3 class="work-card-title">Туры на <em>Камчатку</em> — «Живая Камчатка»</h3>
+          <p class="work-card-desc">Сайт на Tilda с квизом для подбора тура, онлайн-бронированием, программой по дням, домиками с термальными источниками.</p>
+          <div class="work-card-meta"><span class="stack">Tilda</span><span>12 дней</span></div>
+          <a href="/works/kamchatka" class="work-card-link">Читать кейс</a>
+        </div>
+      </article>
+    </div>
+    <div class="nda-block reveal">
+      <p class="nda-text">Есть <strong>ещё 9 проектов</strong>, которые не публикуются по просьбе клиентов. Покажу и расскажу о них лично — напишите в удобном канале связи.</p>
+      <a href="/#contact" class="btn-mega"><span>Обсудить</span><span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+<section class="works-cta">
+  <div class="container">
+    <div class="works-cta-wrap reveal">
+      <h2 class="works-cta-title">Хотите сайт <em>как один из этих</em>?</h2>
+      <p class="works-cta-desc">Расскажите о своей задаче — подберу формат, стек и покажу похожие кейсы. Отвечу в течение 2 часов.</p>
+      <a href="/process" class="btn-mega"><span>Заполнить бриф</span><span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a href="/" class="logo"><span class="logo-mark"></span><span class="logo-text"><span class="logo-name">Andy.craft</span><span class="logo-sub">gositepro.ru</span></span></a>
+        <p class="footer-brand-text">Индивидуальный веб-разработчик. Создаю сайты, которые работают на бизнес — от брифа до запуска и далее.</p>
+      </div>
+      <div class="footer-col"><h4>Разделы</h4><ul><li><a href="/works/">Проекты</a></li><li><a href="/services">Услуги</a></li><li><a href="/process">Процесс</a></li><li><a href="/#faq">Вопросы</a></li></ul></div>
+      <div class="footer-col"><h4>Связь</h4><ul><li><a href="https://t.me/Andrey101090" target="_blank" rel="noopener">Telegram · @Andrey101090</a></li><li><a href="https://wa.me/79773087655" target="_blank" rel="noopener">WhatsApp · +7 977 308-76-55</a></li><li><a href="https://max.ru/u/f9LHodD0cOK_9WEEOScW1Ku-PW2GXywiwMVo05vq1VqOA1x8RciLvuZ_-qM" target="_blank" rel="noopener">MAX</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span class="footer-copy">© 2026 gositepro.ru · Андрей · Andy.craft</span><span class="footer-credits">Сделано с <em>вниманием</em> к деталям</span></div>
+  </div>
+</footer>
+<script>
+const noise=document.getElementById('noise'),nctx=noise.getContext('2d');
+function resizeN(){noise.width=window.innerWidth;noise.height=window.innerHeight;}resizeN();window.addEventListener('resize',resizeN);
+function drawN(){const w=noise.width,h=noise.height,img=nctx.createImageData(w,h),d=img.data;for(let i=0;i<d.length;i+=4){const v=Math.random()*255;d[i]=d[i+1]=d[i+2]=v;d[i+3]=255;}nctx.putImageData(img,0,0);}
+let nt=0;(function loop(){nt++;if(nt%3===0)drawN();requestAnimationFrame(loop);})();drawN();
+const io=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:0.1});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const filterBtns=document.querySelectorAll('.filter-btn');
+const cards=document.querySelectorAll('.work-card');
+let activeFilters={niche:'all',stack:'all'};
+filterBtns.forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const type=btn.dataset.filter,value=btn.dataset.value;
+    activeFilters[type]=value;
+    document.querySelectorAll(`.filter-btn[data-filter="${type}"]`).forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    applyFilters();
+  });
+});
+function applyFilters(){
+  cards.forEach(card=>{
+    const showNiche=activeFilters.niche==='all'||activeFilters.niche===card.dataset.niche;
+    const showStack=activeFilters.stack==='all'||activeFilters.stack===card.dataset.stack;
+    card.style.display=(showNiche&&showStack)?'flex':'none';
+  });
+}
+</script>
+</body>
+</html>
